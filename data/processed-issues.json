@@ -236,5 +236,12 @@
     "status": "resolved",
     "at": "2026-11-28T12:53:17.674Z",
     "attempts": 3
+  },
+  "86": {
+    "issue": 86,
+    "status": "failed",
+    "reason": "発明の生成に失敗しました: AIの出力が空です",
+    "at": "2026-11-29T01:14:08.962Z",
+    "attempts": 1
   }
 }
