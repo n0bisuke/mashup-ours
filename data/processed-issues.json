@@ -239,9 +239,8 @@
   },
   "86": {
     "issue": 86,
-    "status": "failed",
-    "reason": "発明の生成に失敗しました: AIの出力が空です",
-    "at": "2026-11-29T10:14:34.954Z",
-    "attempts": 2
+    "status": "resolved",
+    "at": "2026-11-29T13:15:08.266Z",
+    "attempts": 3
   }
 }

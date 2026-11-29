@@ -2057,5 +2057,69 @@
       "自動難易度調整",
       "サーボモーター"
     ]
+  },
+  {
+    "id": "mashup-000036",
+    "schemaVersion": 1,
+    "title": "スピン・オーディオVR フィールドゲーム",
+    "summary": "子どもたちが手で回すスピン式コントローラと音声・ハプティックフィードバックを組み合わせ、BLEビーコンで位置追跡し、VR音響誘導と数式パズルで障害をクリアしながら自然探検を楽しむ、低消費電力の統合型アウトドアイベントシステム。",
+    "concept": "本発明は、学校の遠足や自然体験教室、視覚障害者向けのアウトドア学習に最適な、音声・ハプティック・VRを統合した新型フィールドゲームです。子どもは小型のスピンコントローラを手に取り、回転速度で進行方向や速度を設定。ESP32ベースのマイクロコントローラがBLEビーコンから取得した現在位置をリアルタイムで解析し、音声合成（TTS）とサーボモーターで視覚的なフィードバックを同時に提供します。さらにVRヘッドセット（低重みのウェアラブル型）を装着し、音響誘導によって自然環境を仮想的に再現。障害物はKenKen数式とTetrisブロック落下物理を組み合わせたパズルで解消し、音声コマンドまたは数値入力で操作。各時点でLCDに簡易指示を表示し、画面に頼らない使い方を強化。飲料自動注ぎサーボは、探索のワンポイントを達成するとポーションを自動で注ぎ、報酬として機能します。音声認識はTensorFlow Liteで実装され、発話の多様なフレーズに対応。低電力設計で2週間以上連続使用可能で、保護者や教員はリアルタイムで子どもの位置と状態をモニターでき、安心して教育を進められる点が大きな特色です。",
+    "mechanism": "本機器は主にESP32とBLEビーコンを基盤に構成され、サーボモーター、ハプティック振動モータ、TTS音声合成、TensorFlow Lite音声認識モジュールを同時稼働させます。スピンコントローラの回転速度はADCで読み取り、音響誘導の高さや速度を変数化。位置情報はRSSI強度のマッピングでオフラインで推定し、ペンダント型VRヘッドセット（耳あたりの軽量型）にBGM・オーディオ波形を送信。オーディオは3D空間に配置し、障害物の位置や方向を音響で示します。障害を解除するためのパズルは、KenKenの数式を解答するとTetrisブロックが落下し、障害が消えるロジックを内蔵し、サーボで飲料自動注ぎ機構をドリブン。LCDはシート状に配置し、バッテリー残量、現在ミッションステータスを表示。全体はUSB-Cで充電可能で、必要に応じてラインビーコンを用いて遠隔プレイヤーとの同期を行います。",
+    "useCases": [
+      "遠足や自然観察時に教師がリアルタイムで位置と進捗を把握しつつ、子どもが音声・ハプティックで安全に走行できる環境を創出。",
+      "視覚障害者の子ども向けに音響誘導だけで自然探索を楽しませ、パズルで脳を刺激。",
+      "公園やテーマパークでの短時間体験型ゲームとして、親子で共同プレイを提供。",
+      "遠隔地の生徒と連携し、ラインビーコンで位置共有しながら協同課題を解決。",
+      "物理的な動作と認知的課題を組み合わせたリハビリテーションツールとして、障害者支援。",
+      "教育用として、プログラミングやロジック思考を学ぶ授業に統合し、実際の動作で学習を体験。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000009",
+        "trait": "低消費電力マイクロコントローラとBLEビーコン位置情報取得、サーボモータで頭・手を動かすアクチュエータ、ハプティック振動モータ、音声合成・音声認識、FSMで状態管理、3Dプリント軽量ハンドスピナー本体といった、子ども向け対話型トレイルガイドのハードウェア・ソフトウェア設計。"
+      },
+      {
+        "parentId": "mashup-000027",
+        "trait": "音響誘導付きVR、KenKen数式ロジックとTetrisブロック落下物理を組み合わせたパズル、サーボモーターによる飲料自動注ぎ、LCD表示、顔認証センサー、LINE Beaconで位置情報取得、低電力・軽量設計という、視覚障害者向けVRゴルフ・ブロックパズルの先進的機能と利用設計。"
+      }
+    ],
+    "parents": [
+      "mashup-000009",
+      "mashup-000027"
+    ],
+    "generation": 5,
+    "mode": "fusion",
+    "sourceIssue": 86,
+    "slot": "2026-11-29T13",
+    "createdAt": "2026-11-29T13:15:08.266Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek, child-friendly handheld spinner device with a smooth rotating wheel and embedded sensors, placed on a forest trail. The spinner interface shows a small OLED display and a subtle LED ring. A child wearing a lightweight VR headset listens to sound cues and feels gentle haptic vibrations. Around the scene, BLE beacons pulse softly. Visual cues of obstacles appear as floating Tetris blocks, while a small servo arm dispenses a drink. The background shows a vibrant park with trees, a clear sky, and subtle audio waveforms illustrated in the air, conveying audio guidance and interactive play. The image conveys educational adventure, inclusivity, and cutting-edge technology, suitable for a promotional thumbnail. The style is vibrant, realistic yet slightly stylized, appealing to families and educational institutions.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000036.png",
+    "requestHash": "e8c287759254462e3c4aa8331752a5d1683296b05ce8c0ef8481f5e82d357248",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "BLE",
+      "Servo",
+      "Haptic",
+      "Audio TTS",
+      "TensorFlow Lite"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "日常生活",
+      "教育・学習"
+    ],
+    "keywords": [
+      "スピンコントローラ",
+      "音声案内",
+      "ハプティック",
+      "VR音響誘導",
+      "数式パズル",
+      "位置情報追跡",
+      "低消費電力",
+      "連携体験"
+    ]
   }
 ]
