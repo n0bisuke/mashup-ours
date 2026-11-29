@@ -242,5 +242,12 @@
     "status": "resolved",
     "at": "2026-11-29T13:15:08.266Z",
     "attempts": 3
+  },
+  "87": {
+    "issue": 87,
+    "status": "failed",
+    "reason": "発明の生成に失敗しました: inheritedFromA（親Aからの継承）がありません",
+    "at": "2026-11-29T20:25:45.847Z",
+    "attempts": 1
   }
 }
