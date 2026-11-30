@@ -2121,5 +2121,68 @@
       "低消費電力",
       "連携体験"
     ]
+  },
+  {
+    "id": "mashup-000037",
+    "schemaVersion": 1,
+    "title": "音響誘導VRゴルフ・飲飲セーフティマスター",
+    "summary": "視覚障害者も高級リゾート利用者も対象に、音響誘導付きVRゴルフと自動飲料供給、姿勢安定・酔い判定で安全に楽しむ総合エンターテインメントシステム。",
+    "concept": "本発明は、音響誘導によるVRゴルフを視覚障害者に直感的に楽しんでもらい、同時に高級山岳リゾートでの飲酒・姿勢不安定を安全に管理できる新しいエンターテインメント体験を提供する。VRヘッドセットにマイクロボードを装着し、音声コマンドでドリンクを自動注ぎ。また、ジャイロセンサーで姿勢をリアルタイム取得し、AI酔い判定アルゴリズムがゲーム難易度を調整。LINE Beaconで位置情報を取得し、遠隔プレイヤーとの同期や仮想ショップでの報酬購入が可能。AIアバターが音声で案内し、TetrisブロックとKenKen数式で障害物を操作。全デバイスを低電力設計で軽量化し、携帯性とスマートフォン連携を実現。",
+    "mechanism": "1) 音響誘導とハプティックフィードバックを駆使したVRヘッドセットでゴルフショットを音声と振動で伝達。2) ESP32マイクロボードがマイク/音声入力を解析し、飲料自動注ぎサーボモーターを制御。3) ジャイロモジュールが姿勢角度を取得し、AI酔い判定モデルに送信。モデルは飲酒量・姿勢変化・ユーザー行動データを元に酔いスコアを算出し、サーバーに送信。4) Node.jsサーバーがクライアントデータを集約し、TLSで暗号化。5) LINE Beaconで正確位置を収集し、遠隔プレイヤーの同期と仮想ショップのレイアウトを決定。6) AIアバターは音声合成でプレイヤーを案内し、K&N数式とTetrisブロック制御を通じて障害物を解除。",
+    "useCases": [
+      "視覚障害者が山岳リゾートで音響誘導のVRゴルフを楽しみ、リアルタイム酔い判定で安全に。",
+      "高級ホテルの客が飲酒しながらVRゴルフでリラックス、姿勢を安定化しつつハプティックでゴルフ感覚を体感。",
+      "遠隔プレイヤー同士がLINEチャットを通じてスコアを競い合い、仮想ショップで温泉クーポンを取得。",
+      "グループトレーニングで、視覚障害者と健常者が協力プレイ、AIアバターが進行指示。",
+      "イベント会場で、飲料自動注ぎと音響誘導ゴルフを組み合わせたフレッシュエンタメ展示。",
+      "アウトドアリゾートのリラックス空間で、自然音とハプティック還元によりゴルフ感覚を楽しむカップルシーン。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000027",
+        "trait": "音響誘導VRゴルフで視覚情報に依存せず音声でプレイを案内し、KenKen数式でTetrisブロックを制御して障害物をクリア。サーボモーターによる自動飲料注ぎとAIアバターで社交性を向上。低電力・軽量設計とLINE Beaconで遠隔プレイヤー連携が特徴。"
+      },
+      {
+        "parentId": "mashup-000033",
+        "trait": "ジャイロモジュールで姿勢角度を取得し、AI酔い判定アルゴリズムでゲーム難易度を自動調整。ハプティックフィードバックでゴルフ感覚を補完。LINE Beaconで位置情報取得し、BOTによるイベント・集合ポイント算出。TLS暗号化通信と仮想ショップ報酬システムで安全性とエンターテインメント性を両立。"
+      }
+    ],
+    "parents": [
+      "mashup-000027",
+      "mashup-000033"
+    ],
+    "generation": 5,
+    "mode": "fusion",
+    "sourceIssue": 87,
+    "slot": "2026-11-30T12",
+    "createdAt": "2026-11-30T12:14:27.638Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek, futuristic handheld VR golf system set against a dramatic mountain and forest backdrop. The device features a lightweight VR headset with integrated speakers, a small touch panel for drink selection, a compact espresso machine tube, and a gyro sensor on the strap. LED haptic panels glow around the headset, indicating real-time vibrations during swings. A palm-sized drink dispenser on the side quietly fills a cup as the player takes a shot. In the virtual scene, a lush golf course with tall pine trees, wind gusts represented by swaying foliage, and a glowing green tee circle fill the horizon. The user’s avatar, visible through the headset, is directed by a soft audio guide emanating from the field, while a friendly AI avatar appears beside the user, delivering friendly instructions and score updates. The overall aesthetics blend high technology with natural elegance, emphasizing safety, immersion, and social connectivity.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000037.png",
+    "requestHash": "bd7461bc13d002d7df3afd75645dc330b6174e3fbb44e603c2d219fe6de0405c",
+    "requesterAuto": true,
+    "technologies": [
+      "VRヘッドセット",
+      "LINE Beacon",
+      "Bluetooth Low Energy",
+      "ハプティックフィードバックデバイス",
+      "ジャイロモジュール",
+      "ESP32マイクロボード"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "音響誘導",
+      "VRゴルフ",
+      "飲料自動注ぎ",
+      "AI酔い判定",
+      "姿勢安定",
+      "ハプティック",
+      "LINE Beacon",
+      "マルチモーダル"
+    ]
   }
 ]
