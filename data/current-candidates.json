@@ -1,79 +1,69 @@
 {
   "schemaVersion": 1,
-  "slot": "2026-11-29T1845",
-  "generatedAt": "2026-11-29T18:45:24.128Z",
-  "nextSlot": "2026-11-29T1900",
+  "slot": "2026-11-30T0045",
+  "generatedAt": "2026-11-30T00:54:41.491Z",
+  "nextSlot": "2026-11-30T0100",
   "source": "data/sample-prototypes.json",
   "candidates": [
     {
-      "id": "protopedia:1118",
-      "title": "ボランティアを探すアプリ",
-      "sourceUrl": "https://protopedia.net/prototype/1118",
-      "summary": "スマホのGPSを使用して助けたい/助けてほしい人の場所や話せる言語を表示し、マッチング可能にします。 日本を訪れる外国人は年々増加しており、2020年にはオリンピックも開催されます。 そんな中、日本語は世界有数の難解な言語であり、多くの外国人が路頭に迷うことは火を見るよりも明らかです。 そのような状況を解決するため、誰でも持っているスマホのGPSを使用し、 地図でお互いの位置を表示することでボランティアとボランティアを必要としている人を相互検索可能とします。 \\ 1.自分の情報(助けたい/助けが必要、性別、話せる言語)を登録 2.助けが必要/助けたい人の位置が地図に表示される ※検索条件(性別、話せる言語)指定も可能",
+      "id": "protopedia:1123",
+      "title": "寝かしつけ時に帰宅回避Bot",
+      "sourceUrl": "https://protopedia.net/prototype/1123",
+      "summary": "小さい子供を寝かしつけしているときにうっかり帰宅してしまい子供が覚醒、寝かしつけやり直しになることほど悲しいことはありません。 寝かしつけ時帰宅回避Botは家で寝かしつけがおこなわれているのか、もう寝かしつけが終わったのかを教えてくれるBotです。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/71d14cbf-771f-4b47-9973-11be13a6fb2a.png",
+      "mainUrl": "https://protopedia.net/pic/75e25d37-8765-44fc-8836-4bd4cee86558.jpg",
       "authors": [
-        "@kanekoakira",
-        "@okanori",
-        "@okku",
-        "@shioyui"
+        "ajimitei@ajimitei"
       ],
       "tags": [
-        "android",
-        "GPS",
-        "Kivy",
-        "Mapview",
-        "Python",
-        "REST API"
+        "M5Stack"
       ],
       "status": 2,
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:93",
-      "title": "ドライブメモ for くるくるピ",
-      "sourceUrl": "https://protopedia.net/prototype/93",
-      "summary": "ドライブ中の気になる場所を見つけた時にくるくるピっと記録する 。",
+      "id": "protopedia:10",
+      "title": "また、会いに行きたくなるビアサーバー by No Beer No Life",
+      "sourceUrl": "https://protopedia.net/prototype/10",
+      "summary": "若者の飲み文化をつくるため、舞い降りたビアサーバーバーチャルアイドル。 若者はお金がないのです。だから飲みに行きけないのです。 居酒屋よりも安く楽しめる「コンビニ飲み」の文化をつくる仕組みです。 ビアサーバーにバーチャルアイドル（売り子）がついて、お話しします。 (HVC-C認識) 誰かが前を通ったら、「冷えてますよ、飲みませんか？」と声をかけ（人体検出） ビアサーバー側を向いたら、「おにいさん、よってってよ〜」（性別・世代認識） 20歳未満には売ってはいけないので、 TASPOをつかって、シャリーン。するとビールを注ぎます（ここの機械連携は未実装） ↑もちろん、TASPOの電子マネーで決済も完了します。 コンビニ店員さんの手をわずらわせることなく、ビアサーバーがコンビニに。 セブンイレブンがコーヒードリッパーで、とてつもなく売上を上げたように、 ビアサーバーもいきますよ！ たのしいアイドルと共に、ビアサーバーを全国展開します。 参考URL:",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/bf6338ec-5205-413a-bbaf-2239b34fae07.png",
+      "mainUrl": "https://protopedia.net/pic/a7112b01-07ad-4508-ba8a-ebd074a53386.png",
       "authors": [
-        "ひで@blue_islands"
+        "@erikosakashita",
+        "kazu@kazu2112",
+        "TakuKobayashi@takukobayashi",
+        "ひさやん@hisayan"
       ],
-      "status": 4,
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:1137",
-      "title": "ボルダリング×IoT 〜ボルダーとセッターが高め合う世界へ〜",
-      "sourceUrl": "https://protopedia.net/prototype/1137",
-      "summary": "新たな技術に挑戦します。",
+      "id": "protopedia:6",
+      "title": "スキー場での「会えない」を解決し「会いたい」を叶える雪山BOT with LINE Beacon",
+      "sourceUrl": "https://protopedia.net/prototype/6",
+      "summary": "全力でハッカソン！1%のアイデアと99%の実証実験！！",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/95c3afb9-6581-45b0-9326-0ceba9db41d9.png",
+      "mainUrl": "https://protopedia.net/pic/09de39fd-554f-4c27-bc72-4f80267d9150.jpg",
       "authors": [
-        "@yoshihiromaeda"
+        "ひさやん@hisayan",
+        "佐田幸宏@yukihirosada"
       ],
       "tags": [
-        "NRIハッカソン"
+        "LINE Beacon",
+        "ゲレンデ",
+        "新幹線"
       ],
-      "status": 2,
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:1131",
-      "title": "COLOR BLASTER",
-      "sourceUrl": "https://protopedia.net/prototype/1131",
-      "summary": "作品概要 *** ** * ** *** **さあ、あなたの景色をゲームフィールドに。** COLOR BLASTERは身の回りにあるモノの「色」がマトになる新感覚シューティングゲームです。遊び方はシンプル。指定された色を持つモノを探し、狙いを定めてトリガーを引く、たったそれだけ。 場所を問わず、子供も大人も楽しむことができます。",
+      "id": "protopedia:8",
+      "title": "Project Musha 視覚障害体験AR",
+      "sourceUrl": "https://protopedia.net/prototype/8",
+      "summary": "健常者にとって全盲は両目を閉じることで体感できますが、 視野狭窄や色盲がどの程度生活しづらいかは想像しにくいです。 それらをARで体験できるように、プロトタイプをつくりました。 \"左右別々の眼の症状\" を設定できる安価なシミュレーターは、実はなかなかの発明で \"世界初\" と思われます。 別々に設定し、体験すると、かなり気持ち悪いです。 動作環境は Androidスマホ + Chrome Browser 推奨環境は Google CardBoard などのスマホをAR/VRゴーグルにするガジェットです。 ※アプリ化し、いくつかAPIとのマッシュアップも検討したのですが、まずはどなたにも簡単に体験いただきやすいWebブラウザアプリとして開発してみました。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/4ab65b91-f7cd-458b-82c3-9a70a2192b0e.jpg",
+      "mainUrl": "https://protopedia.net/pic/edc84a49-d26a-4336-98d1-053d7dcc716f.png",
       "authors": [
-        "@HironoriSakata"
+        "ひさやん@hisayan"
       ],
-      "tags": [
-        "arduino",
-        "Python",
-        "Raspberry Pi"
-      ],
-      "status": 2,
       "licenseType": "CC BY 4+"
     },
     {
@@ -93,6 +83,6 @@
     }
   ],
   "offspringCandidates": [
-    "mashup-000033"
+    "mashup-000010"
   ]
 }
