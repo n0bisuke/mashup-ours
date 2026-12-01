@@ -2184,5 +2184,67 @@
       "LINE Beacon",
       "マルチモーダル"
     ]
+  },
+  {
+    "id": "mashup-000038",
+    "schemaVersion": 1,
+    "title": "ピークパーティーナビゲーター",
+    "summary": "山岳地帯で仲間と安全・楽しく飲酒ゲームを行うための持ち運び可能デバイス。低消費電力ESP32に内蔵アルコールセンサーとカメラで酔い判定、サーボ付きスマートポーターで自動注ぎ、LED・音声でゲーム進行し、LINE Beaconで位置共有と集結ポイントを提案。",
+    "concept": "ピークパーティーナビゲーターは、登山や登頂時に自然と社交を促進するためのハイブリッドデバイスです。デバイス本体は軽量金属フレームにESP32マイクロコントローラを搭載し、低消費電力設計で数時間連続使用可能。前面にはアルコールセンサーとタッチセンサー、後方には小型サーボモーターを介したスマートポーター（自動注ぎ部）が実装されています。\\n\\n使用者はスマートフォンとBLEで接続し、LINE Beaconを用いて位置情報を共有。BOTがリアルタイムで集結ポイントを提案し、集まったメンバーの合計アルコール濃度が閾値に達するとゲームモードが自動開始。ゲームは音声認識とLEDインジケーターで進行が視覚化され、カメラで酔い度を額外に確認し安全管理も実現。\\n\\nゲームの進行に応じてサーボが自動で好きな飲料（例：温かいそば・日本酒）を注ぎ、プレイヤーは飲みながらクイズやミニアクションを楽しむ。報酬として仮想アイテムが与えられ、LINEでシェアすることで仲間間の交流が深まります。\\n\\nこのデバイスは、アウトドアでの再会をスムーズにしつつ、酔い過ぎ防止と風景を楽しむための統合体験を提供します。",
+    "mechanism": "1. ハードウェア構成\\n- ESP32マイクロコントローラを基盤とし、BLE Low Energyでスマートフォンと通信。\\n- 前面に低消費アルコールセンサーを設置し、呼気中アルコール濃度をリアルタイム取得。\\n- タッチセンサー＆サーボモーターでハンドル回転角度やポーター操作を検知。\\n- LEDインジケーターを多色ディスプレイに統合し、ゲーム状態を視覚化。\\n- スマートポーターはステンレス製でサーボ駆動、自動注ぎ機能を持つ。\\n- モバイル側にはLINE Beaconを用いて位置情報取得とBot管理。\\n\\n2. ソフトウェアフロー\\n- アルコールセンサーとカメラ（スマートフォン）で酔い判定。酔い度が閾値を超えたらESP32がゲーム開始信号をBLEでスマホに送信。\\n- BOTは集まりを検知し、最適な集合ポイントを提案。\\n- ゲームモードは音声認識ライブラリとLED制御でクイズとミニアクションを同期。\\n- ゲーム進行中、サーボモーターが自動で飲料をポーターから各プレイヤーのカップへ注ぎ、LEDが注ぎ状態を表示。\\n- スコアと仮想アイテムはスマートフォンに記録され、LINE上で共有可能。\\n\\n3. 省電力制御\\n- 無音時はモジュールをスリープモード。\\n- アクション発生時のみアクティブにし、バッテリー持続時間を最大化。\\n\\nこの仕組みは、飲酒レベルをゲーム開始条件として自動化し、同時に位置情報共有と安全管理を行い、楽しくかつ責任ある飲酒体験を実現します。",
+    "useCases": [
+      "1. 山岳ハイキングの途中で参加者が集まると、デバイスが自動で会合ポイントを提示し、酔い判定で安全にゲームを開始。",
+      "2. 冬季の登山中、温かいそばの仮想報酬を受け取りつつ、実際にポーターで注がれた温かい飲料で体温保持。",
+      "3. スキーリゾートでの友人同士の集まりに、LINE Beaconで位置を共有し、ゲームと自動注ぎで乾杯。",
+      "4. 登山後の露天カフェで、デバイスがアルコールレベルを測定し、血中アルコールを抑えるクイズで安全性を高める。",
+      "5. アウトドアイベントで設置したポーターと連携し、遠隔地からの参加者も同じゲームに参加。",
+      "6. 登山準備中にデバイスが簡易カメラで酔い度を確認し、事前に飲み過ぎを防止する。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000028",
+        "trait": "本発明は、スピン＆ポア・ソーシャルデバイスから、低消費電力ESP32ベース、アルコール閾値で自動ゲーム開始、タッチ＋サーボで回転角度検知、音声認識＋LEDによる双方向インタラクション、スマートポーターで自動注ぎ、およびBLEでスマホ・クラウド同期といった機能を継承しています。"
+      },
+      {
+        "parentId": "mashup-000003",
+        "trait": "また、雪山ドリンク・ミートアップBOTからは、LINE Beaconを用いた正確な位置情報取得、BOTによるスケジューリングとリアルタイム位置共有、スマートフォンカメラでの酔い判定、クイズとミニアクションを組み合わせたゲームロジック、仮想アイテム報酬を継承し、位置基盤の集結提案と安全管理機能を統合しています。"
+      }
+    ],
+    "parents": [
+      "mashup-000028",
+      "mashup-000003"
+    ],
+    "generation": 4,
+    "mode": "fusion",
+    "sourceIssue": 88,
+    "slot": "2026-12-01T03",
+    "createdAt": "2026-12-01T03:05:45.707Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A rugged outdoor party scene in a snowy mountain setting, featuring a sleek, compact device mounted on a foldable pole. The device has a metallic frame with a clear glass face, LED lights forming colorful patterns, and a small servo-driven pitcher pouring a steaming cup of hot soba into a portable cup held by a smiling hiker. Behind them, the sun glows over snow-covered peaks. A smartphone placed on a nearby path shows a LINE app with real-time beacon data and a game interface. The foreground emphasizes the device’s size, its LED display, and the pouring action, conveying safety, fun, and connectivity in harsh alpine conditions. The illustration is vibrant, with sharp outdoor colors, dynamic lighting, and a focus on the device’s tech features and user interaction.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000038.png",
+    "requestHash": "4f9cb8238b2095f0b298c6efbfe5aa45fc85bb3eda6d322ade14b6e6526a1549",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "BLE Low Energy",
+      "Alcohol Sensor",
+      "Servo Motor",
+      "Touch Sensor",
+      "Voice Recognition"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "アウトドア飲酒ゲーム",
+      "位置情報同期",
+      "自動注ぎ",
+      "音声インタラクション",
+      "仮想報酬",
+      "シェアリング"
+    ]
   }
 ]
