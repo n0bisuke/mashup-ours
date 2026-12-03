@@ -1,20 +1,6 @@
 {
   "schemaVersion": 1,
   "days": {
-    "2026-11-25": {
-      "textCalls": 3,
-      "imageCalls": 2,
-      "inputTokens": 6454,
-      "outputTokens": 7035,
-      "estimatedNeurons": 395
-    },
-    "2026-11-26": {
-      "textCalls": 6,
-      "imageCalls": 2,
-      "inputTokens": 12236,
-      "outputTokens": 10771,
-      "estimatedNeurons": 602
-    },
     "2026-11-27": {
       "textCalls": 5,
       "imageCalls": 1,
@@ -49,6 +35,13 @@
       "inputTokens": 2267,
       "outputTokens": 2330,
       "estimatedNeurons": 148
+    },
+    "2026-12-03": {
+      "textCalls": 4,
+      "imageCalls": 1,
+      "inputTokens": 7248,
+      "outputTokens": 7882,
+      "estimatedNeurons": 390
     }
   }
 }

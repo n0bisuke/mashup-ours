@@ -2246,5 +2246,68 @@
       "仮想報酬",
       "シェアリング"
     ]
+  },
+  {
+    "id": "mashup-000039",
+    "schemaVersion": 1,
+    "title": "IoT投影式VRゴルフ・ホログラムアシストシステム",
+    "summary": "屋外や室内のゴルフ練習を、Wi‑Fi接続可能なプロジェクターとVRヘッドセット、LINE Beacon連携のハプティックデバイスでリアルタイムに可視化・調整。AI酔い判定と姿勢安定を組み合わせ、ユーザーの体調に応じてショット難易度を自動調整する。",
+    "concept": "本システムは、既製プロジェクターをESP32ベースのWi‑FiモジュールでIoT化し、遠隔操作・監視機能を持つ。 ユーザーは、携帯電話やスマートウォッチでLINE Messaging APIに接続し、LINE Beaconで正確な位置情報を取得。VRヘッドセットに映し出されたホログラムゴルフコースは、リアルタイムの姿勢情報（ジャイロモジュール）と飲酒量データを統合し、AI酔い判定アルゴリズムが判定結果を即座に返す。 AIが判定した酔いレベルに応じてプロジェクターが投影するホログラムの反射率や音響誘導のパラメータを自動調整し、またハプティックフィードバックデバイスがショット時の揺れを補正。これにより、山岳リゾートや室内プレイスペースでの安全かつ楽しいゴルフ体験を提供する。 さらに、ノード.jsサーバーはTLS暗号化通信を用いて機密データを保護し、クラウドにスコア・姿勢・位置情報をリアルタイムで蓄積。使用者はLINEチャット内で仲間とスコアを共有したり、仮想ショップで温泉クーポンやトロフィーを購入できる。 本システムは、従来のプロジェクターの有線制御やリモコンに限定されていた課題をWi‑Fi / MQTTによる柔軟な遠隔制御で解消し、同時にVRゴルフの臨場感をハプティックとAIでさらに深化させる。",
+    "mechanism": "1. **プロジェクターIoT化**：ESP32を用いたWi‑Fiモジュールを既製プロジェクターに接続し、MQTT・HTTPで電源ON/OFF、入力切替、明るさ調整を遠隔実行。2. **位置情報取得**：LINE Beaconとスマートフォンを連携し、ユーザーの座標をリアルタイムでサーバへ送信。3. **姿勢・酔い判定**：ジャイロモジュールで姿勢角度を取得、飲酒量データと組み合わせAI酔い判定アルゴリズムで酔いレベルを算出。4. **VRホログラム連携**：VRヘッドセットとプロジェクターを同期し、投影されたホログラム上に姿勢情報とショットデータをオーバーレイ。5. **ハプティック補正**：ハプティックフィードバックデバイスが姿勢データをリアルタイム解析し、揺れを補正。6. **LINE通信**：LINE Messaging APIを通じてイベント通知、スコア共有、仮想ショップ取引を行い、TLS暗号化でデータを保護。",
+    "useCases": [
+      "1. 山岳リゾートで飲酒しながらVRゴルフを楽しむ客が、酔いレベルに応じて難易度を自動調整され安全にプレイできる。",
+      "2. 室内トレーニング施設で、遠隔地からプロジェクターを操作し、講師がリアルタイムで姿勢チェックと指導を行う。",
+      "3. グループでのスポーツイベントで、LINEグループにスコアや位置情報を共有し、仮想ショップで報酬を購入。",
+      "4. 大学の体育館で、学生が自宅からVRゴルフの練習を遠隔で受ける際IoTプロジェクターがコースを投影。",
+      "5. 家庭用に設定し、親子で実際のホールを模した投影でゴルフを学ぶ。",
+      "6. 企業のリトリートでチームビルディングとして、遠隔でコラボレーションしながらゴルフを楽しむ。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000033",
+        "trait": "Audioメトロゴルフ・ミーティングGyroBot の特徴を継承し、AI酔い判定アルゴリズム、姿勢安定（ジャイロモジュール）、ハプティックフィードバック、LINE Beaconによる正確位置取得、LINE Messaging API でのイベントスケジュールと集合ポイント算出、TLS暗号化通信、仮想ショップ報酬システムを実装。"
+      },
+      {
+        "parentId": "protopedia:2",
+        "trait": "プロジェクターをIoTしてみたの構成要素を継承し、Wi‑Fiモジュールとマイクロコントローラ（ESP32等）を用いた既製プロジェクターのIoT化、遠隔操作・監視機能、低コストでのワイヤレス制御により既存装置を簡易改造して使用できる点を採用。"
+      }
+    ],
+    "parents": [
+      "mashup-000033",
+      "protopedia:2"
+    ],
+    "generation": 4,
+    "mode": "fusion",
+    "sourceIssue": 90,
+    "slot": "2026-12-03T03",
+    "createdAt": "2026-12-03T03:42:06.364Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A compact, sleek device set up on a rustic wooden table in a mountain lodge. The device consists of a thin, integrated projector that casts a vibrant holographic golf course onto a nearby wall, a worn leather VR headset resting on a comfortable chair, and a small wearable strap around the wrist—a haptic feedback band connected via Bluetooth. The projector’s housing is adorned with a subtle, illuminated LINE Beacon logo and small LED indicators. In the background, a smartphone screen displays a LINE chat interface with real-time score updates and an event notification popup. The scene conveys a blend of high-tech remote control with cozy, outdoor leisure. The lighting is warm, with a glow from the projector’s LED, highlighting the realism of the projected turf and the soothing red hue of the haptic band. The overall composition emphasizes the integration of IoT, VR, and haptic technology for an immersive golf experience.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000039.png",
+    "requestHash": "c2ebcfabaefe532dc7a2339efef12ed63338aac1ee5764a64d4a49fd60482595",
+    "requesterAuto": true,
+    "technologies": [
+      "Wi‑Fi",
+      "ESP32",
+      "Bluetooth Low Energy",
+      "VRヘッドセット",
+      "ハプティックフィードバックデバイス",
+      "ジャイロモジュール"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "VRゴルフ",
+      "IoTプロジェクター",
+      "ハプティックフィードバック",
+      "AI酔い判定",
+      "LINE Beacon",
+      "姿勢安定",
+      "遠隔操作",
+      "ホログラム投影"
+    ]
   }
 ]
