@@ -2309,5 +2309,68 @@
       "遠隔操作",
       "ホログラム投影"
     ]
+  },
+  {
+    "id": "mashup-000040",
+    "schemaVersion": 1,
+    "title": "音響誘導VR登山ミートアップシステム",
+    "summary": "音声で山岳地形をガイドし、姿勢と酔いをモニタリングしながらペアのハイカーとバーチャル・パズルで協力して安全に集まり、飲料を自動補給する多感覚ハイキング支援システム。",
+    "concept": "本システムは、山岳トレッキングを行うユーザーがヘッドセット型のVRマテリアルを装着し、リアルタイムで音響による地形案内を受けることで視覚障害者や遠方での文脈での安全性を確保します。加えて、可搬型ジャイロ台を装備した姿勢検知モジュールとスマートフォンのカメラを用いたAI酔い判定により、登山者の姿勢とアルコール摂取レベルを継続的にモニタリング。これにより、危険な姿勢や酔い過ぎを回避するためにヘッドセットの音声ガイドが緊急停止または距離調整を指示します。ミートアップ要素として、LINE Beaconにより位置情報を取得し、最適な集合ポイントを自動算出。到着時にはAIアバターが折り紙のようにV字型のKenKenパズルを提示し、解答すると自動ドリンクディスペンサーが水分補給を行う。加えて、仮想ショップ機能で現地の特産品や安全装備を購入でき、ゲーム的報酬でハイキングを楽しむことができます。使い方は、ジャイロ台を立てて姿勢を安定化させ、ヘッドセットの音声ガイドに従い山道を歩き、パズルを解きながら飲料を補給し、指定のミートアップ地点で他の登山者と交流。",
+    "mechanism": "1) ハードウェア構成：VRヘッドセット、音響誘導用スピーカー、ラインビーコン、Bluetooth付きジャイロ台、ESP32マイクロボード、サーボモーター式自動ドリンクディスペンサー、LCD表示ユニット。2) データ取得：ジャイロ角速度から姿勢偏差を算出、スマートフォンカメラ映像からAIにより酔い判定、ラインビーコンRSSIで距離計測。3) SNS連携：TLS暗号化通信で位置・姿勢・酔いデータをサーバへ送信、サーバは機械学習モデルで安全リスクを評価。4) 音響誘導：VR空間内に合わせてリアルタイム音声ガイドを生成、ユーザーはヘッドセットで聞きながら実際の山道を歩く。5) KenKenパズル：音声で数式を提示し、正解すると仮想障害ブロックが消え、ユーザーの進路が開く。6) 自動ドリンクディスペンサー：サーボモーターでミニタンクから水を噴射し、ユーザーはタップで必要量を取得。7) AIアバター：ユーザー認証後、会話を行い、ミーティングポイントへ誘導。8) 仮想ショップ：報酬ポイントで現地特産品を購入、履歴はブロックチェーンで管理。",
+    "useCases": [
+      "1) 残暑時の山岳ハイキングで視覚障害者が音響ガイド＋姿勢モニタで安全に進む。",
+      "2) オフロードバイクで疲労が進む際、ジャイロ台と酔い判定で急降下中の姿勢を調整。",
+      "3) ヨガスタジオで参加者がサーボ飲料補給とKenKenパズルを組み合わせ、インタラクティブ指導。",
+      "4) 野外フェスで参加者がミートアップポイントを音響で案内され、仮想ショップで特産品購入。",
+      "5) 災害時の避難誘導で位置データと姿勢監視から安全ルートを音声で提案。",
+      "6) 観光客がVRで自転車ツアーを体験し、途中の飲料補給と障害解決を音響で楽しむ。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000008",
+        "trait": "モジュール式ジャイロ台による姿勢制御と位置情報取得、AI酔い判定、LINE Beaconでの距離測定、仮想ショップと報酬システム、TLS暗号化通信、ゲーム化されたミーティング提案。"
+      },
+      {
+        "parentId": "mashup-000027",
+        "trait": "VRヘッドセットと音響誘導システム、ESP32を用いたハプティック・音声入力、KenKen数式ロジックでTetrisブロックを操作、サーボモーターによる飲料自動注ぎ、AIアバターが案内し遠隔プレイヤーと連携、低電力設計および3Dプリント軽量ボディ。"
+      }
+    ],
+    "parents": [
+      "mashup-000008",
+      "mashup-000027"
+    ],
+    "generation": 5,
+    "mode": "fusion",
+    "sourceIssue": 91,
+    "slot": "2026-12-04T08",
+    "createdAt": "2026-12-04T08:55:27.149Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A futuristic mountain hiking scene featuring a sleek VR headset emitting clear audio cues, a small gyro stabilizer device on a portable pole, a minimalist servo-based drink dispenser projecting a glass of water, and holographic puzzle blocks floating above a winding trail. The foreground shows a visually impaired hiker holding the headset, guided by a friendly AI avatar in translucent form, while a soft glow highlights the beacon-coded path. The background mountain range is visible with subtle, abstract paths illuminated by floating icons indicating joystick controls. The image conveys safety, technology, and collaborative fun in a rugged outdoor setting.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000040.png",
+    "requestHash": "077b4d3a1c404d83b428ddb822e07f66a1ab1e9714d5aaa6a51592225083097b",
+    "requesterAuto": true,
+    "technologies": [
+      "VR headset",
+      "Audio guidance system",
+      "Bluetooth",
+      "LINE Beacon",
+      "ESP32",
+      "Servo motor"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "医療・ヘルスケア"
+    ],
+    "keywords": [
+      "音響誘導",
+      "VR登山",
+      "姿勢検知",
+      "酔い判定",
+      "自動ドリンクディスペンサー",
+      "KenKenパズル",
+      "ミートアップ"
+    ]
   }
 ]
