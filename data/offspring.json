@@ -2372,5 +2372,67 @@
       "KenKenパズル",
       "ミートアップ"
     ]
+  },
+  {
+    "id": "mashup-000041",
+    "schemaVersion": 1,
+    "title": "スマート AR ビアフェスティバル・ディスポーター",
+    "summary": "アウトドアでの飲酒体験を安全かつ創造的に提供する、顔認証・決済連携の自動ビールサーバーと AR アートジェネレーターを統合したデバイス。",
+    "concept": "スキー場や山岳リゾートのパーティーで、顔認証で年齢確認、TASPO決済で即時ビール注ぎを行いながら、アルコールセンサーとモーション検知でリアルタイム AR アートを投影。LED・サーボでデバイス自身を演出し、LINE Botで友人位置共有と再会案内を自動実行。友人同士が集合する「再会スポット」を提案し、到着通知を送ることで、飲酒リスクを抑えつつエンタメ性を高める。参加者はスマートフォンで音声コマンドやテーマ切替を行い、AR がスキー装備の上に映し出される。",
+    "mechanism": "デバイスはESP32 MCUで動作し、内蔵アルコールセンサーと3軸ジャイロ・加速度計でアルコール濃度と手の回転を検知。検知が高いと Spirit Mode が起動し、OpenGL ES ベースの AR ライブラリがリアルタイム 3D アートを生成。サーボモーターと LED 配列で姿勢演出。HVC‑C 顔認識センサーが接近ユーザーの性別・年齢を判定し、年齢が 20 歳以上なら TASPO 決済端末にタッチで連携し、ビールタンクから自動注ぎ。LCD が簡易 UI を提供。LINE Beacon と BLE により位置情報を取得し、LINE Bot API で友人リストを自動生成。Bot が到着通知・再会場所提案を送信。音声認識でテーマ切替指示を受け付け、AR ロジックを更新。",
+    "useCases": [
+      "1. スキー場のパーティーで、参加者がビールを飲みながら AR アートでお互いを楽しみ、LINE Botで再会ポイントを共有。",
+      "2. 雪山のハイキング途中の休憩所で、顔認証で未成年排除しつつ自動注ぎを利用。",
+      "3. アウトドアイベント会場で、ビアサーバーが友人リストを作成し、到着時に音声案内を行う。",
+      "4. 学生キャンプで、年齢判定と決済で安全にビールを楽しめ、LED演出付きでお祭り雰囲気。",
+      "5. 大型観光施設の展望台で、AR とビールの組み合わせで訪問者を惹きつける。",
+      "6. 高級ホテルの屋上ラウンジで、フェスティバル感覚の飲酒体験と友人再会案内を提供。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000031",
+        "trait": "ESP32ベースの低消費電力アルコールセンサー、3軸ジャイロ・加速度計、サーボモーター、LEDディスプレイ、BLE Beacon、LINE BOT、FSM制御、音声認識ライブラリ、OpenGL ESベースのARロジックを活用し、アルコールとモーション検知でリアルタイム AR アートと音楽を生成し、位置情報共有で再会場所を提案する機能を保持。"
+      },
+      {
+        "parentId": "mashup-000005",
+        "trait": "HVC‑C 顔認証センサーによる性別・年齢判定、TASPO決済端末、LINE Beaconアンテナ、LINE Bot API、AIアバターエンジン、LCDディスプレイ、ビールタンク・注ぎ装置を統合し、顔認証で未成年排除と即時決済、自動注ぎ、バーチャルアイドルによる案内、友人リスト生成・到着通知機能を継承。"
+      }
+    ],
+    "parents": [
+      "mashup-000031",
+      "mashup-000005"
+    ],
+    "generation": 5,
+    "mode": "fusion",
+    "sourceIssue": 92,
+    "slot": "2026-12-04T14",
+    "createdAt": "2026-12-04T14:02:21.064Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek translucent beverage dispenser mounted on a pole, featuring an LED strip encircling the body, a small servo arm projecting a holographic swirl, a touch‑free TASPO scanner on the side, a tiny camera for facial recognition, and a high‑resolution LCD screen displaying AR art. The device emits a soft blue glow against a snowy backdrop, with a gentle water spray from the beer nozzle and LED beams forming dynamic patterns. The scene illustrates a group of skiers, standing around the dispenser, laughing and sharing a drink while AR artworks swirl above them, and a LINE Bot icon floating in the air indicating a reunion notification.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000041.png",
+    "requestHash": "31c01364f136d0ea37ee73c333ed2bfcf528a2778909ca44b23aae6bd0fc20fe",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "BLE",
+      "LINE Bot",
+      "OpenGL ES",
+      "Alcohol Sensor",
+      "Gyro/Accel"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "アウトドア",
+      "日常生活"
+    ],
+    "keywords": [
+      "AR",
+      "ビール自動注ぎ",
+      "年齢認証",
+      "位置情報共有",
+      "サーボ演出",
+      "音声認識"
+    ]
   }
 ]
