@@ -2497,5 +2497,70 @@
       "安全モニタリング",
       "ARプロジェクション"
     ]
+  },
+  {
+    "id": "mashup-000043",
+    "schemaVersion": 1,
+    "title": "スノースピンVRゴルフパズル",
+    "summary": "雪山やスキー場を舞台に、音響誘導付きVRゴルフを数式パズルで操作し、回転するセンサー付きロボットが安全を誘導しつつ自動飲料を注ぐ新感覚のアウトドアゲーム体験。",
+    "concept": "【利用場面】スキー場の休憩エリアや屋内雪パークで、参加者はヘッドセットを装着し、音声と音響誘導でバンカーを抜けるゴルフ体験を楽しむ。ゴルフコースは仮想空間で、雪を模したベッドにTetrisブロックが落下、プレーヤーはKenKen数式を解いてブロックの移動を制御する。周囲は薄氷が敷かれ、実際にロボットが回転しながら再会ポイントを提案し、GPS・ビーコンで位置共有。ロボットはサーボでホットドリンクを注ぎ、音声合成で安全指示とゲーム進行を案内。遠隔プレイヤーはLINE Botを通じて同時進行。視覚障害者向けには音響のみで情報を取得でき、全員が同等に参加可能。",
+    "mechanism": "1)VRヘッドセットとESP32マイクロボードを用い音響誘導と音声認識でプレイヤーのショットを定義。2)KenKenアルゴリズムが入力を解析し、Tetrisロジックで雪ブロックの落下と回転を決定。3)サーボモーターで自動飲料注ぎを実行、LCDに種目情報を表示。4)ロボット側はジャイロ・タッチセンサーで姿勢を安定させ、GPS・ビーコンで位置を測定し、FSMで安全モード・ゲームモードを切り替える。5) ESP32同士UDPでリアルタイムデータを共有、LINE Botはクイズ結果と仮想アイテムを送信。6)音声合成はローカルで実行し、遅延を最小化。",
+    "useCases": [
+      "1. スキー場での新人研修：コースをVRで学び、数式で障害をクリアしながら安全指示を受ける。",
+      "2. 屋内雪パークイベント：幅広い年齢層が音響誘導でゴルフとパズルを同時に楽しむ。",
+      "3. コーポレートチームビルディング：遠隔チームがLINE Bot経由で協働し、リーダーシップを発揮。",
+      "4. 視覚障害者向けスポーツ：音響で操作し、数字で戦略を立てるユニークな競技。",
+      "5. 教育用途：数学問題を解くことでゲーム内の障害物を操作し、論理的思考を養う。",
+      "6. ホテル内リラクゼーション：自動ドリンクと安全ガイド付きでゲストに非日常体験を提供。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000027",
+        "trait": "音響誘導VRゴルフコース、KenKen数式を使ったTetrisブロック制御、サーボモーターによる自動飲料注ぎ、AIアバター会話、LINE Beaconで位置情報取得、低電力・軽量設計。"
+      },
+      {
+        "parentId": "mashup-000016",
+        "trait": "ロボットの回転・タッチ・音声統合FSM、サーボで動きを演出、ESP32低消費電力、酔い判定連動、リアルタイム位置共有、LINE Botとの連携による安全提案。"
+      }
+    ],
+    "parents": [
+      "mashup-000027",
+      "mashup-000016"
+    ],
+    "generation": 5,
+    "mode": "fusion",
+    "sourceIssue": 97,
+    "slot": "2026-12-06T20",
+    "createdAt": "2026-12-06T20:22:24.134Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A futuristic portable VR golf set perched on a snow-covered ski slope. A sleek, silver robot with spinning turquoise lights gently rotates beside a player wearing a lightweight headset. The robot holds a steaming cup of cocoa, its servo arm poised to pour. Audible wave icons emanate from the headset, guiding the player. The background shows a crisp white landscape with subtle snowflakes and distant mountains. In the foreground, a Tetris-style block of ice is falling, interrupted by a glowing mathematical equation overlay. The scene conveys a blend of high-tech audio guidance, puzzle solving, and warm beverage service in an outdoor winter setting, all rendered in vibrant, high-resolution 3D.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000043.png",
+    "requestHash": "a33ddb2b48f5d8b5b4225d6eb33456737d152dcf2a002626e61360ea9295d1a4",
+    "requesterAuto": true,
+    "technologies": [
+      "VRヘッドセット",
+      "ESP32",
+      "音声合成（TTS）",
+      "サーボモーター",
+      "Beacon",
+      "GPS"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活",
+      "教育・学習"
+    ],
+    "keywords": [
+      "音響誘導",
+      "VRゴルフ",
+      "数式パズル",
+      "スノー",
+      "スピンボット",
+      "自動飲料",
+      "安全指導",
+      "リモートプレイ"
+    ]
   }
 ]
