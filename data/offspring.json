@@ -2434,5 +2434,68 @@
       "サーボ演出",
       "音声認識"
     ]
+  },
+  {
+    "id": "mashup-000042",
+    "schemaVersion": 1,
+    "title": "SnowRunner Art‑VR: ハプティック・アルコール・グラフィティ体験",
+    "summary": "VRヘッドセットとハプティックバックパックを装着したランナーが、M5StickVで収集した身体データとアルコール濃度を基にリアルタイムで3Dグラフィティと金色フレークを生成し、AR投影で雪景色に彩りを添えるインタラクティブ安全エンターテイメントシステム。",
+    "concept": "SnowRunner Art‑VRは、雪山やトレイルでランニングを行うユーザーに向けて、VRヘッドセット、ハプティックバックパック、手持ちMeccanoコントローラ、M5StickVといった複数デバイスを連携させた完全統合型体験を提供する。ランナーは走行中にジャイロ・加速度計で姿勢・加速度を検知し、心拍とアルコール濃度センサが安全状態を監視。VR内では360度音響誘導とハプティック振動が方向やペースを示し、手コントローラで3Dグラフィティの筆圧や角度を操作できる。M5StickVは身体データとアルコール濃度をNode‑REDに送信し、瞬時に金色フレークの散布とLEDスコア表示をトリガー。さらにARエンジンがリアルタイムで3Dアートを雪面や周囲の壁に投影し、他参加者とのソーシャル距離を保ちながら共同創作を楽しめる。LINE Messaging APIで進捗や報酬を友達に共有し、競争要素も付加。全体システムはBluetooth Low Energyでデバイスをシームレスに接続し、低電力モードで長時間使用できる設計。",
+    "mechanism": "1. ハプティックバックパック：肩・腰部に複数振動モーターを配置し、リアルタイムの位置情報とペース情報を振動でフィードバック。2. VRヘッドセット：360度音響誘導とビジュアルを通じて方向・速度を提示。3. Meccanoベースコントローラ：Arduinoで3軸ジャイロ＋加速度計をフィルタリング、BLEでVRへ送信。4. M5StickV：ESP32をベースに3軸ジャイロ・加速度計、低消費アルコールセンサ、心拍・歩幅センサーを搭載し、BLEでNode‑REDへデータ送信。5. Node‑RED：データ統合ロジックを構築。アルコール濃度が閾値を超えるとSpirit Modeを発動し、金色フレーク散布とLEDスコア表示をトリガー。6. ARエンジン：OpenGL ESベースでスマートフォンやARヘッドセットへ3Dグラフィティを投影。7. LINE連携：LINE Messaging APIで進捗通知・仮想報酬を送信。8. 安全モニタリング：顔認識で識別、アルコール・心拍データをリアルタイム監視し、異常時はアラートとペース制御を実行。全てのデバイスはBLEビーコンで位置情報を取得し、スムーズな同期を実現。",
+    "useCases": [
+      "1. スキー場での友好ランニング：VRとARで安全に走りながら、グラフィティと金色フレークでスコアを競う。",
+      "2. スポーツイベント：大会中にLINEで順位を共有し、リアルタイムハプティックでペースを調整。",
+      "3. IoTギャラリー展示：参加者が走行して生成したアートをARで観覧、SNSに投稿。",
+      "4. 学校のアウトドア教室：安全モニタリング付きで子どもたちが走ると、クイズと報酬で学習。",
+      "5. 企業のチームビルディング：ランナーが協力して巨大な3Dアートを作成し、社内SNSで共有。",
+      "6. バーチャル休暇：自宅で仮想雪山を走り、ARで風景に彩りを添える。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000023",
+        "trait": "スノーリバー・アルコグラフィトリックの特徴である、手で回すモーションで生成される3Dグラフィティ、アルコールセンサで酔い判定してSpirit Modeを発動し、サーボモーターとLEDリングで報酬を可視化する機能。ARエンジンによる投影とNode‑REDによるクイズロジックも継承。"
+      },
+      {
+        "parentId": "mashup-000034",
+        "trait": "VRハプティック・ジロカバディランナーの構成要素である、VRヘッドセットによる360度音響誘導、ハプティックバックパックを用いた安全モニタリングとペース誘導、Meccanoベース手コントローラによる高精度姿勢制御、LINE Messaging APIでのソーシャル連携、顔認識・酒精濃度・心拍・歩幅センサーを利用したリアルタイム安全管理機能。"
+      }
+    ],
+    "parents": [
+      "mashup-000023",
+      "mashup-000034"
+    ],
+    "generation": 6,
+    "mode": "fusion",
+    "sourceIssue": 96,
+    "slot": "2026-12-06T13",
+    "createdAt": "2026-12-06T13:17:14.479Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A dynamic thumbnail image featuring a winter trail scene with a runner wearing a sleek VR headset and a snug haptic backpack that emits subtle vibration patterns. The runner holds a Meccano-style controller, and a compact M5StickV device glows on their wrist. Above the runner, a glowing 3D graffiti artwork spikes upward, rendered in vivid colors and projected onto the snowy ground, while glittering gold flakes cascade from the M5StickV. The background shows a pristine snowy mountain with a faint sun reflection, and a small lotus-shaped LED ring lights up around the M5StickV. The scene conveys an energetic blend of adventure, technology, and artistic creation, making it clear that this is an interactive VR/AR running art experience. The design should be vibrant, futuristic, and eye-catching, emphasizing motion, sound, and visual spectacle. The thumbnail should be ready for app store listing, with bold title text overlay and a crisp, high-resolution illustration style.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000042.png",
+    "requestHash": "e5fed22e53a9d0008ef017fe0db62f04629454927d8c04ed99d7bbc282817888",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "M5StickV",
+      "BLE",
+      "Node-RED",
+      "OpenGL ES AR Engine",
+      "VR Headset"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "アウトドア",
+      "日常生活"
+    ],
+    "keywords": [
+      "VR",
+      "ハプティック",
+      "アルコール感知",
+      "3Dグラフィティ",
+      "LINE連携",
+      "安全モニタリング",
+      "ARプロジェクション"
+    ]
   }
 ]
