@@ -1,21 +1,66 @@
 {
   "schemaVersion": 1,
-  "slot": "2026-12-08T1145",
-  "generatedAt": "2026-12-08T11:48:16.953Z",
-  "nextSlot": "2026-12-08T1200",
+  "slot": "2026-12-08T2230",
+  "generatedAt": "2026-12-08T22:39:37.628Z",
+  "nextSlot": "2026-12-08T2245",
   "source": "data/sample-prototypes.json",
   "candidates": [
     {
-      "id": "protopedia:1138",
-      "title": "Prace - キミの走りで制圧セヨ(ランニング × 道場破り)",
-      "sourceUrl": "https://protopedia.net/prototype/1138",
-      "summary": "ランニングの新しい世界観を作り上げます!ぜひタッチ&トライなどで御覧ください!",
+      "id": "protopedia:1131",
+      "title": "COLOR BLASTER",
+      "sourceUrl": "https://protopedia.net/prototype/1131",
+      "summary": "作品概要 *** ** * ** *** **さあ、あなたの景色をゲームフィールドに。** COLOR BLASTERは身の回りにあるモノの「色」がマトになる新感覚シューティングゲームです。遊び方はシンプル。指定された色を持つモノを探し、狙いを定めてトリガーを引く、たったそれだけ。 場所を問わず、子供も大人も楽しむことができます。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/63e708bb-d380-4fe7-9b35-37a23c185d4e.png",
+      "mainUrl": "https://protopedia.net/pic/4ab65b91-f7cd-458b-82c3-9a70a2192b0e.jpg",
       "authors": [
-        "@izumiwatanabe",
-        "@jonghyochang",
-        "@wataruyamaguchi"
+        "@HironoriSakata"
+      ],
+      "tags": [
+        "arduino",
+        "Python",
+        "Raspberry Pi"
+      ],
+      "status": 2,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:12",
+      "title": "DrunkenMaster byDrunker5",
+      "sourceUrl": "https://protopedia.net/prototype/12",
+      "summary": "お酒の場を楽しくするゲームです。酔っ払ってないとゲームはできません。",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/88dc4f01-de60-4ad9-969c-a6f31f48451d.png",
+      "authors": [
+        "@yuukankin",
+        "ひさやん@hisayan",
+        "佐田幸宏@yukihirosada"
+      ],
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:22",
+      "title": "コスラッピー",
+      "sourceUrl": "https://protopedia.net/prototype/22",
+      "summary": "クラッピーのコスプレ用です参考URL:",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/6c255377-2995-4a7f-9ee5-77b75faeb943.jpg",
+      "authors": [
+        "Masawo Yamazaki@masawoyamazaki"
+      ],
+      "tags": [
+        "クラッピーチャレンジ"
+      ],
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:1137",
+      "title": "ボルダリング×IoT 〜ボルダーとセッターが高め合う世界へ〜",
+      "sourceUrl": "https://protopedia.net/prototype/1137",
+      "summary": "新たな技術に挑戦します。",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/95c3afb9-6581-45b0-9326-0ceba9db41d9.png",
+      "authors": [
+        "@yoshihiromaeda"
       ],
       "tags": [
         "NRIハッカソン"
@@ -24,81 +69,23 @@
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:2042",
-      "title": "ケッセ鬼を滅するMRチャンバラ運動アプリ",
-      "sourceUrl": "https://protopedia.net/prototype/2042",
-      "summary": "刀を振り回すチャンバラゲームによって有酸素運動を日々行い、減量を支援します。",
+      "id": "protopedia:3676",
+      "title": "メカノによる高精度機械式ジャイロ実験台",
+      "sourceUrl": "https://protopedia.net/prototype/3676",
+      "summary": "Meccano Based High-Precision Gyroscope Platform",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/1e83aa14-13a5-4df4-a9e7-a559122dd98e.png",
+      "mainUrl": "https://protopedia.net/pic/290cc5ef-dee1-41eb-9621-191bac4e384d.jpg",
       "authors": [
-        "HideG@hideg"
+        "Liem Peng Hong@liemph"
       ],
       "tags": [
-        "MagicLeap",
-        "MR",
-        "ゲーミフィケーション",
-        "呼吸"
+        "ジャイロ"
       ],
       "status": 4,
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:10",
-      "title": "また、会いに行きたくなるビアサーバー by No Beer No Life",
-      "sourceUrl": "https://protopedia.net/prototype/10",
-      "summary": "若者の飲み文化をつくるため、舞い降りたビアサーバーバーチャルアイドル。 若者はお金がないのです。だから飲みに行きけないのです。 居酒屋よりも安く楽しめる「コンビニ飲み」の文化をつくる仕組みです。 ビアサーバーにバーチャルアイドル（売り子）がついて、お話しします。 (HVC-C認識) 誰かが前を通ったら、「冷えてますよ、飲みませんか？」と声をかけ（人体検出） ビアサーバー側を向いたら、「おにいさん、よってってよ〜」（性別・世代認識） 20歳未満には売ってはいけないので、 TASPOをつかって、シャリーン。するとビールを注ぎます（ここの機械連携は未実装） ↑もちろん、TASPOの電子マネーで決済も完了します。 コンビニ店員さんの手をわずらわせることなく、ビアサーバーがコンビニに。 セブンイレブンがコーヒードリッパーで、とてつもなく売上を上げたように、 ビアサーバーもいきますよ！ たのしいアイドルと共に、ビアサーバーを全国展開します。 参考URL:",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/a7112b01-07ad-4508-ba8a-ebd074a53386.png",
-      "authors": [
-        "@erikosakashita",
-        "kazu@kazu2112",
-        "TakuKobayashi@takukobayashi",
-        "ひさやん@hisayan"
-      ],
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:1118",
-      "title": "ボランティアを探すアプリ",
-      "sourceUrl": "https://protopedia.net/prototype/1118",
-      "summary": "スマホのGPSを使用して助けたい/助けてほしい人の場所や話せる言語を表示し、マッチング可能にします。 日本を訪れる外国人は年々増加しており、2020年にはオリンピックも開催されます。 そんな中、日本語は世界有数の難解な言語であり、多くの外国人が路頭に迷うことは火を見るよりも明らかです。 そのような状況を解決するため、誰でも持っているスマホのGPSを使用し、 地図でお互いの位置を表示することでボランティアとボランティアを必要としている人を相互検索可能とします。 \\ 1.自分の情報(助けたい/助けが必要、性別、話せる言語)を登録 2.助けが必要/助けたい人の位置が地図に表示される ※検索条件(性別、話せる言語)指定も可能",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/71d14cbf-771f-4b47-9973-11be13a6fb2a.png",
-      "authors": [
-        "@kanekoakira",
-        "@okanori",
-        "@okku",
-        "@shioyui"
-      ],
-      "tags": [
-        "android",
-        "GPS",
-        "Kivy",
-        "Mapview",
-        "Python",
-        "REST API"
-      ],
-      "status": 2,
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:1123",
-      "title": "寝かしつけ時に帰宅回避Bot",
-      "sourceUrl": "https://protopedia.net/prototype/1123",
-      "summary": "小さい子供を寝かしつけしているときにうっかり帰宅してしまい子供が覚醒、寝かしつけやり直しになることほど悲しいことはありません。 寝かしつけ時帰宅回避Botは家で寝かしつけがおこなわれているのか、もう寝かしつけが終わったのかを教えてくれるBotです。",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/75e25d37-8765-44fc-8836-4bd4cee86558.jpg",
-      "authors": [
-        "ajimitei@ajimitei"
-      ],
-      "tags": [
-        "M5Stack"
-      ],
-      "status": 2,
       "licenseType": "CC BY 4+"
     }
   ],
   "offspringCandidates": [
-    "mashup-000015"
+    "mashup-000028"
   ]
 }
