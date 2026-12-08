@@ -2562,5 +2562,70 @@
       "安全指導",
       "リモートプレイ"
     ]
+  },
+  {
+    "id": "mashup-000044",
+    "schemaVersion": 1,
+    "title": "SpinTrail VRアートガイド",
+    "summary": "子どもがVRヘッドセットとスピンコントローラを使い、ハプティック振動と音声案内で自然トレイルを探索しながら、ARに描くアートで学びと遊びを同時に体験するハイブリッドガイドシステム。",
+    "concept": "SpinTrail VRアートガイドは、学校の遠足や家族のハイキング、アウトドア学習イベントで活躍する次世代のトレイルガイドです。子どもは軽量のスピンコントローラを手に取り、VRヘッドセットで仮想の森や山を歩きます。スピン速度や回転角によってストーリーが進行し、BLEビーコンで取得したGPS情報に応じて音声案内が変化。ハプティック振動は道の危険箇所やポイントを指示し、サーボモータで仮想アバターが手や頭を動かしつつフィードバックを提供。さらに、AR投影で木や岩にリアルタイムで絵を描くことで、自然環境にまつわる歴史や生態を学びながら創作活動が楽しめます。親や教師はスマホアプリで子どもの位置・体調をモニタリングでき、疲労状態や心拍数に応じて休憩や安全メッセージが表示されます。これにより、安全を確保しつつ、身体活動と創造性を同時に促進するデュアルモードの体験が実現します。",
+    "mechanism": "ハードウェアは以下の構成で実現されます。VRヘッドセットは高解像度ディスプレイと頭部追跡センサーを備え、スピンコントローラは電感式回転センサーと3軸加速度計で回転速度・角度を取得。ESP32ベースのマイクロコントローラがBLEビーコンと通信し、位置情報を取得。音声合成はTensorFlow Liteで実装したTTSエンジンがリアルタイムに案内を生成。サーボモータはフィギュアの頭・手の動きを制御し、ハプティックモータは振動でフィードバック。LEDはスコアや状態表示に使用。AR投影はOpenGL ESベースのエンジンが三角形マップを生成し、木や岩に投影。ゲームフローはC++で実装した有限状態機械で管理し、スピン速度に応じてストーリーモードを切り替える。エネルギー効率は低消費電力設計で、1回の充電で2週間以上の使用を可能にします。",
+    "useCases": [
+      "1. 学校の自然探索授業：児童が安全に学びつつ、ベンチタイムにアートを楽しむ。",
+      "2. 家族でのハイキング：両親が子どもの位置と状態をリモートで確認しながら家族で冒険。",
+      "3. 公園イベント：子ども向けワークショップでAR絵描き体験を提供。",
+      "4. クリスマス・ハロウィンのトレイルパーティー：テーマ別ARが季節感を演出。",
+      "5. アウトドア訓練キャンプ：体力と創造性を同時に鍛える。",
+      "6. 個人のフィットネス＋アート散策：健康促進と情操教育を組み合わせた新感覚エクササイズ。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000042",
+        "trait": "SnowRunner Art‑VRのハプティック振動を利用し、歩行ペースや姿勢に応じて振動でペース誘導を行いながら、3Dグラフィティと金色フレーク散布機能を取り入れたAR投影とLEDスコア表示を実装。さらに、BLEビーコンによる位置同期と低消費電力設計を継承し、ユーザー体験を安全かつインタラクティブに保つ。"
+      },
+      {
+        "parentId": "mashup-000009",
+        "trait": "SpinTrailガイドの低消費電力ESP32マイクロコントローラ、BLEビーコンと連動した位置情報取得、サーボモータで頭・手の視覚フィードバック、ハプティック振動モータによる障害物提示、音声合成＋TensorFlow Liteによる音声案内、FSMによる状態管理、そしてスピン速度でストーリーテリングをゲーム化する仕組みを採用。"
+      }
+    ],
+    "parents": [
+      "mashup-000042",
+      "mashup-000009"
+    ],
+    "generation": 7,
+    "mode": "fusion",
+    "sourceIssue": 99,
+    "slot": "2026-12-08T01",
+    "createdAt": "2026-12-08T01:51:26.950Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A vibrant illustration of a child wearing a sleek VR headset and holding a lightweight spinning controller, standing on an illuminated forest trail. The background shows translucent AR murals projected onto trees, with gold glitter particles floating around. An LED panel displays a score, while a subtle haptic vibration icon is embedded in the controller. A smartwatch on the child’s wrist indicates heart rate. The scene conveys a blend of nature exploration, virtual art creation, and interactive guidance with clear symbols of haptic feedback, voice navigation, and LED status.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000044.png",
+    "requestHash": "0dbfdc4b4a1b34b1d5b5bcd35e8377102c34c6d8ad639f3924e076827003a9b3",
+    "requesterAuto": true,
+    "technologies": [
+      "VRヘッドセット",
+      "ESP32",
+      "BLEビーコン",
+      "ハプティックモータ",
+      "サーボモータ",
+      "TensorFlow Lite"
+    ],
+    "domains": [
+      "教育・学習",
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "VR",
+      "ハプティック",
+      "スピンコントローラ",
+      "トレイルガイド",
+      "AR投影",
+      "音声案内",
+      "低電力設計",
+      "フィードバック"
+    ]
   }
 ]
