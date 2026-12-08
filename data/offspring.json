@@ -2627,5 +2627,68 @@
       "低電力設計",
       "フィードバック"
     ]
+  },
+  {
+    "id": "mashup-000045",
+    "schemaVersion": 1,
+    "title": "SkiSpin VRアートトレイルシステム",
+    "summary": "設置型スキーウェアに組み込まれたESP32ベースのアルコール・モーション検知とスピンコントローラで、VRヘッドセットとAR投影を連携させ、スキー場や山岳トレイルを安全かつ創造的に探索・学習できるポータブルガイドデバイス。",
+    "concept": "SkiSpin VRアートトレイルシステムは、スキー場やバックカントリーでの滑走中に使用できるウェアラブルデバイスです。装着者はサンダルやジャケットに取り付けられた小型マウントにスピンコントローラとESP32を搭載。アプリまたはVRヘッドセットと連携し、スピンの回転角と加速度から現在のスコアと進捗をリアルタイムで表示し、音声合成でガイドやストーリーを案内。AR投影システムが滑走路やトレイル上に立体的なアートを描き、サーボモーターとLEDでデバイス自身が振動・光で演出します。さらに、アルコールレベルを検知し過度飲酒を警告すると同時にARアートの複雑度を自動調整し、滑走者の安全を確保。参加者は滑走しながらVR空間で絵を描く体験や、ARで地形の危険箇所をハプティック振動で知らせるため、楽しく学びながら危険を回避できます。家族や友人同士の位置共有もBLEビーコンと連携し、最適な再会ポイントを提案。アウトドア愛好家、スキーヤー、教育現場でのフィールドワークなどに活用可能。",
+    "mechanism": "デバイスはESP32を中心に構成され、内蔵の低消費電力アルコールセンサーと3軸ジャイロ・加速度計で装着者のアルコール濃度とモーションをリアルタイムで取得。測定データはBLE Beaconを介して同じスポットにいる他デバイスに送信され、LINE BOTや専用アプリで位置情報を共有。\\nスピンコントローラは電磁式回転センサーと3軸加速度計を統合し、ユーザーがホイールを回すと周囲のAR内容を次々に切り替え、VRヘッドセットの頭部追跡と合わせて視点を動的に変更。\\nサーボモーターはLEDディスプレイと連動し、デバイスの姿勢を変化させてアートを装飾。LEDはスコアや警告を可視化。\\nハプティックモータはスピン速度やトレイルの危険箇所に応じた振動を提供し、身体に直接フィードバック。\\nOpenGL ESベースのAR投影はスマートフォンカメラ映像に対して即座に3Dアートを重ね、TTSにより音声ガイドを合成。\\n全体はC++有限状態機械でゲームフローを管理し、ユーザーの行動に応じたスムーズな遷移を実現。",
+    "useCases": [
+      "1. スキー場で滑走中にVRヘッドセットを装着し、AR投影でトレイル情報をリアルタイムに確認しながら安全に滑走。",
+      "2. 子ども連れの家族がトレイル・ハイキング中、スピンコントローラでストーリーを進め、ハプティックで危険箇所を感知。",
+      "3. スキーリゾートのイベントで参加者がアルコールを適度に飲みながらARアートを描き、SNS映像を生成。",
+      "4. 教育機関がフィールドアクティビティに利用し、自然環境についてVRとARで学びながら身体を動かす体験。",
+      "5. スキー競技チームが練習時に位置情報共有と最適な再会場所を自動提案し、チームワークを促進。",
+      "6. アウトドアイベントで音声案内とLED表示を組み合わせ、参加者全員が同じ情報を共有しながらトレイルを探索。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000031",
+        "trait": "スキー&スピリットARマッチングデバイスからは、低消費電力ESP32ベースのアルコールセンサー、3軸ジャイロ・加速度計でモーション検知し、サーボモーターとLEDでデバイス自身を演出し、BLE BeaconとLINE BOTで位置情報共有や再会場所提案を行う機能を継承。"
+      },
+      {
+        "parentId": "mashup-000044",
+        "trait": "SpinTrail VRアートガイドからは、VRヘッドセットと頭部追跡、スピンコントローラでストーリー進行、BLEビーコンで位置同期、サーボモーター・ハプティックモータでアバター動作・振動フィードバック、LEDでスコア表示、AR投影で即時絵描画と学習支援の機能を継承。"
+      }
+    ],
+    "parents": [
+      "mashup-000031",
+      "mashup-000044"
+    ],
+    "generation": 8,
+    "mode": "fusion",
+    "sourceIssue": 100,
+    "slot": "2026-12-08T15",
+    "createdAt": "2026-12-08T15:24:54.179Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A futuristic, compact wearable device strapped onto a skier’s jacket, featuring a sleek black housing with illuminated LED strips around the edges. The device has a small, circular spin controller on the chest area that glows with a blue light when activated. Attached to the jacket are miniature servos and vibration motors, subtly visible through semi-transparent panels. A transparent dome-shaped AR projector sits over the skier’s head, projecting colorful, dynamic 3D art onto the snowy terrain ahead. A small, semi-transparent screen on the side of the device displays real-time music and score data, with a subtle status LED that changes color based on alcohol level detection. In the background, a ski slope is shown with a colorful trail path overlay, highlighting navigation cues and safe zones. The entire scene conveys an immersive blend of VR headset technology, AR projection, motion sensors, and haptic feedback, all designed for safe yet creative mountain exploration. The lighting is crisp and contrasts well with the white snow, showcasing the device’s sleek design and user-friendly interface.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000045.png",
+    "requestHash": "76da3563235030586ee5d1bcc0ad4f7cafa84403f5f770f0739025cd8718253e",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "BLE Beacon",
+      "AR投影",
+      "VRヘッドセット",
+      "スピンコントローラ",
+      "サーボモーター"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント"
+    ],
+    "keywords": [
+      "VR",
+      "AR",
+      "スキー",
+      "アウトドア",
+      "音声案内",
+      "ハプティック",
+      "アルコール検知",
+      "ポータブル"
+    ]
   }
 ]
