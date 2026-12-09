@@ -1,96 +1,95 @@
 {
   "schemaVersion": 1,
-  "slot": "2026-12-09T0700",
-  "generatedAt": "2026-12-09T07:13:48.391Z",
-  "nextSlot": "2026-12-09T0715",
+  "slot": "2026-12-09T2230",
+  "generatedAt": "2026-12-09T22:34:14.677Z",
+  "nextSlot": "2026-12-09T2245",
   "source": "data/sample-prototypes.json",
   "candidates": [
     {
-      "id": "protopedia:5",
-      "title": "KENPARIS（ケンパリス）",
-      "sourceUrl": "https://protopedia.net/prototype/5",
-      "summary": "ケンケンパって昔やりましたよね？テトリスって昔やりましたよね？",
+      "id": "protopedia:18",
+      "title": "ハンドクラッピナー",
+      "sourceUrl": "https://protopedia.net/prototype/18",
+      "summary": "結構よく回ります *** ** * ** *** ハンドスピナー (2枚タイプ) パチパチトールくん (赤・黄各1個) 参考URL:",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/a7a7ae1f-5507-4c89-81c7-023aa920642e.png",
+      "mainUrl": "https://protopedia.net/pic/035f119d-9aa9-4f5e-88b6-e49b732c1491.jpg",
       "authors": [
-        "ひさやん@hisayan",
-        "ピーターパーカー@peterparker",
-        "佐田幸宏@yukihirosada",
-        "山森美穂@yamamo"
+        "Masawo Yamazaki@masawoyamazaki"
       ],
       "tags": [
-        "micro:bit",
-        "ケンケンパ",
-        "体力勝負"
+        "クラッピーチャレンジ"
       ],
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:8",
-      "title": "Project Musha 視覚障害体験AR",
-      "sourceUrl": "https://protopedia.net/prototype/8",
-      "summary": "健常者にとって全盲は両目を閉じることで体感できますが、 視野狭窄や色盲がどの程度生活しづらいかは想像しにくいです。 それらをARで体験できるように、プロトタイプをつくりました。 \"左右別々の眼の症状\" を設定できる安価なシミュレーターは、実はなかなかの発明で \"世界初\" と思われます。 別々に設定し、体験すると、かなり気持ち悪いです。 動作環境は Androidスマホ + Chrome Browser 推奨環境は Google CardBoard などのスマホをAR/VRゴーグルにするガジェットです。 ※アプリ化し、いくつかAPIとのマッシュアップも検討したのですが、まずはどなたにも簡単に体験いただきやすいWebブラウザアプリとして開発してみました。",
+      "id": "protopedia:1138",
+      "title": "Prace - キミの走りで制圧セヨ(ランニング × 道場破り)",
+      "sourceUrl": "https://protopedia.net/prototype/1138",
+      "summary": "ランニングの新しい世界観を作り上げます!ぜひタッチ&トライなどで御覧ください!",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/edc84a49-d26a-4336-98d1-053d7dcc716f.png",
+      "mainUrl": "https://protopedia.net/pic/63e708bb-d380-4fe7-9b35-37a23c185d4e.png",
+      "authors": [
+        "@izumiwatanabe",
+        "@jonghyochang",
+        "@wataruyamaguchi"
+      ],
+      "tags": [
+        "NRIハッカソン"
+      ],
+      "status": 2,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:1",
+      "title": "クラッピーで仮装大賞",
+      "sourceUrl": "https://protopedia.net/prototype/1",
+      "summary": "合格したい！",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/9c507193-d695-4795-b0e6-4a11daa719e9.jpg",
       "authors": [
         "ひさやん@hisayan"
       ],
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:6",
-      "title": "スキー場での「会えない」を解決し「会いたい」を叶える雪山BOT with LINE Beacon",
-      "sourceUrl": "https://protopedia.net/prototype/6",
-      "summary": "全力でハッカソン！1%のアイデアと99%の実証実験！！",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/09de39fd-554f-4c27-bc72-4f80267d9150.jpg",
-      "authors": [
-        "ひさやん@hisayan",
-        "佐田幸宏@yukihirosada"
-      ],
       "tags": [
-        "LINE Beacon",
-        "ゲレンデ",
-        "新幹線"
+        "おもちゃ",
+        "クラッピーチャレンジ"
       ],
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:3676",
-      "title": "メカノによる高精度機械式ジャイロ実験台",
-      "sourceUrl": "https://protopedia.net/prototype/3676",
-      "summary": "Meccano Based High-Precision Gyroscope Platform",
+      "id": "protopedia:22",
+      "title": "コスラッピー",
+      "sourceUrl": "https://protopedia.net/prototype/22",
+      "summary": "クラッピーのコスプレ用です参考URL:",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/290cc5ef-dee1-41eb-9621-191bac4e384d.jpg",
+      "mainUrl": "https://protopedia.net/pic/6c255377-2995-4a7f-9ee5-77b75faeb943.jpg",
       "authors": [
-        "Liem Peng Hong@liemph"
+        "Masawo Yamazaki@masawoyamazaki"
       ],
       "tags": [
-        "ジャイロ"
+        "クラッピーチャレンジ"
+      ],
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:2042",
+      "title": "ケッセ鬼を滅するMRチャンバラ運動アプリ",
+      "sourceUrl": "https://protopedia.net/prototype/2042",
+      "summary": "刀を振り回すチャンバラゲームによって有酸素運動を日々行い、減量を支援します。",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/1e83aa14-13a5-4df4-a9e7-a559122dd98e.png",
+      "authors": [
+        "HideG@hideg"
+      ],
+      "tags": [
+        "MagicLeap",
+        "MR",
+        "ゲーミフィケーション",
+        "呼吸"
       ],
       "status": 4,
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:4",
-      "title": "Pour or Drink",
-      "sourceUrl": "https://protopedia.net/prototype/4",
-      "summary": "一瞬で仲良くなれます。",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/ddf1faf1-faf5-4a70-b079-c0a0b5b9644a.jpg",
-      "authors": [
-        "ひさやん@hisayan",
-        "佐田幸宏@yukihirosada",
-        "鈴木まなみ@rin2tree"
-      ],
-      "tags": [
-        "ノーコード",
-        "飲み会が盛り上がる"
-      ],
       "licenseType": "CC BY 4+"
     }
   ],
   "offspringCandidates": [
-    "mashup-000042"
+    "mashup-000040"
   ]
 }
