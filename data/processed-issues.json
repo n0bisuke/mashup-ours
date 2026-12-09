@@ -337,5 +337,12 @@
     "status": "resolved",
     "at": "2026-12-09T00:39:21.631Z",
     "attempts": 1
+  },
+  "102": {
+    "issue": 102,
+    "status": "failed",
+    "reason": "発明の生成に失敗しました: timeout: Cloudflare Workers AI [timeout]: タイムアウト",
+    "at": "2026-12-09T14:44:28.046Z",
+    "attempts": 1
   }
 }
