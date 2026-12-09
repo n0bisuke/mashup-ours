@@ -2690,5 +2690,69 @@
       "アルコール検知",
       "ポータブル"
     ]
+  },
+  {
+    "id": "mashup-000046",
+    "schemaVersion": 1,
+    "title": "スノースピンAR栄誉装置",
+    "summary": "雪山で手軽に回すスピンでアルコールセンサーと位置情報が連動し、AR 3Dアートと音楽を生成しながらLINE BOTが安全管理と再会場所を提案する、インタラクティブなアウトドア飲み会支援装置。",
+    "concept": "雪山登山やスキーリゾートで、スピン式のハンドリングデバイスを手に取り、スピン角度と呼気アルコール濃度を感知すると、デバイスは自動的にゲーム進行とリアルタイムARアートを起動します。デバイスはBLE Beaconで周囲の位置情報を取得し、LINE BOTと連携して最適な集合ポイントや到着通知を行うことで、参加者間の安全な再会をサポートします。音声認識によりアートテーマを切り替えたり、ゲームコマンドを実行できるため、口だけで操作することも可能です。LEDとサーボモーターがデバイス自体を演出し、アルコールレベルが高い時はアートの複雑度を自動的に軽減し、過度の飲酒を抑制します。アウトドア愛好家は、雪山での飲み会を安全にゲーム化し、友人・家族と創造的なエンターテインメントを共有できます。",
+    "mechanism": "本装置はESP32を中心に低消費電力アルコールセンサー、3軸ジャイロ・加速度計、BLE Beacon、サーボモーター、LEDディスプレイ、音声認識ライブラリ、OpenGL ESベースのARロジックを統合。FSMで状態遷移を管理し、スピン角度をクイズやミニアクションにマッピング。アルコールレベルをリアルタイムで測定し、一定値を超えるとARアートの複雑度を抑える安全機能を発動。BLEで位置情報を取得し、LINE BOT APIと連携して会場内の再会場所を提案・通知。サーボモーターは振動フィードバックとして使用され、LEDは状態表示に利用。音声認識により「テーマ変更」や「ゲーム開始」等のコマンドを受け付け、全ての操作を音声で完結できるように設計。",
+    "useCases": [
+      "1. スキー場での集団飲み会：スピンデバイスを手に取り、スピン角度と飲酒量に応じてARアートが変化。集団で楽しみながらLINE BOTが集合場所を提案。",
+      "2. 山岳ハイキンググループ：デバイスを持ち歩き、途中でスピン＆飲酒判定を行い、過度の飲酒を可視化。",
+      "3. アウトドアイベント：設定したスピン角度でクイズを実施し、正解者にLEDでポイントを表示。",
+      "4. 単独登山者：持ち運びが軽量で位置情報を共有、LINE BOTが最適な出口案内を送信。",
+      "5. ベテラン・初心者の飲み会：ギミックとしてスマートフォンのカメラ映像でARアートを投影し、音楽と連動。",
+      "6. 教育的なアウトドア研修：アルコールセンサーとゲームで健康指導を行い、学習効果を高める。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000020",
+        "trait": "雪山スピン・ミートアップBOTからは、スピン角度によるクイズ・ゲームトリガー、低消費電力アルコールセンサー、Bluetooth Low Energyでの位置情報共有、LINE BOTによる集合ポイント通知、音声認識による操作性、リアルタイム酔いレベル表示と仮想アイテム報酬のゲーム化要素を継承。"
+      },
+      {
+        "parentId": "mashup-000031",
+        "trait": "スキー&スピリットARマッチングデバイスからは、3軸ジャイロ・加速度計でのモーション検知、サーボモーターとLEDによるデバイス演出、BLE Beaconでの位置情報連携と再会場所提案、AR 3Dアートと音楽生成、音声認識ライブラリによるテーマ切替、アルコール高時にアート複雑度低減する安全機能を継承。"
+      }
+    ],
+    "parents": [
+      "mashup-000020",
+      "mashup-000031"
+    ],
+    "generation": 5,
+    "mode": "fusion",
+    "sourceIssue": 101,
+    "slot": "2026-12-09T00",
+    "createdAt": "2026-12-09T00:39:21.631Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A compact wearable device strapped to a ski glove, featuring a circular spin dial on the forearm. When spun, LEDs around the dial light up in patterns tied to spinning speed. The device's wristband glows softly, indicating alcohol level with a gradient from green to red. From a distance, a subtle holographic 3D snowflake rises above the device, changing color as the user spins faster. The glove’s back displays a small AR map of the surrounding ski area, with a glowing arrow pointing toward the next meetup spot. The device emits gentle vibrations through the servo motor when the user reaches a safe alcohol threshold. The whole setup projects miniature snow-capped peaks onto the user’s surroundings via a lightweight AR screen, blending real-world terrain with animated, music‑driven snow effects. The scene shows hikers in snowy clothing, holding the gloves, laughing, and playing a game while the device’s LED lights pulse in sync with the background music.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000046.png",
+    "requestHash": "8f004954ad6265b8ff474c0aa09c752bdeb3b7e6c7f259b71b8ad2fb66162f2b",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "Bluetooth Low Energy",
+      "BLE Beacon",
+      "LINE BOT",
+      "AR (OpenGL ES)",
+      "低消費電力アルコールセンサー"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "スピンゲーム",
+      "アルコールセンサー",
+      "位置情報共有",
+      "ARアート",
+      "音声認識",
+      "BLE Beacon",
+      "LINE BOT",
+      "サーボ演出"
+    ]
   }
 ]

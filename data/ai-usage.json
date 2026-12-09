@@ -28,6 +28,13 @@
       "inputTokens": 19706,
       "outputTokens": 18598,
       "estimatedNeurons": 954
+    },
+    "2026-12-09": {
+      "textCalls": 2,
+      "imageCalls": 1,
+      "inputTokens": 4708,
+      "outputTokens": 3745,
+      "estimatedNeurons": 231
     }
   }
 }
