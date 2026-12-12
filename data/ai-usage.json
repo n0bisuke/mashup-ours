@@ -35,6 +35,13 @@
       "inputTokens": 14280,
       "outputTokens": 15000,
       "estimatedNeurons": 666
+    },
+    "2026-12-12": {
+      "textCalls": 3,
+      "imageCalls": 0,
+      "inputTokens": 6930,
+      "outputTokens": 7500,
+      "estimatedNeurons": 330
     }
   }
 }
