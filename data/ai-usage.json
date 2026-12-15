@@ -1,13 +1,6 @@
 {
   "schemaVersion": 1,
   "days": {
-    "2026-12-08": {
-      "textCalls": 9,
-      "imageCalls": 2,
-      "inputTokens": 19706,
-      "outputTokens": 18598,
-      "estimatedNeurons": 954
-    },
     "2026-12-09": {
       "textCalls": 9,
       "imageCalls": 1,
@@ -49,6 +42,13 @@
       "inputTokens": 14718,
       "outputTokens": 15000,
       "estimatedNeurons": 678
+    },
+    "2026-12-15": {
+      "textCalls": 4,
+      "imageCalls": 0,
+      "inputTokens": 8728,
+      "outputTokens": 8388,
+      "estimatedNeurons": 387
     }
   }
 }
