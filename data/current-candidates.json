@@ -1,19 +1,43 @@
 {
   "schemaVersion": 1,
-  "slot": "2026-12-15T0345",
-  "generatedAt": "2026-12-15T03:49:36.730Z",
-  "nextSlot": "2026-12-15T0400",
+  "slot": "2026-12-16T0000",
+  "generatedAt": "2026-12-16T00:13:54.872Z",
+  "nextSlot": "2026-12-16T0015",
   "source": "data/sample-prototypes.json",
   "candidates": [
     {
-      "id": "protopedia:8",
-      "title": "Project Musha 視覚障害体験AR",
-      "sourceUrl": "https://protopedia.net/prototype/8",
-      "summary": "健常者にとって全盲は両目を閉じることで体感できますが、 視野狭窄や色盲がどの程度生活しづらいかは想像しにくいです。 それらをARで体験できるように、プロトタイプをつくりました。 \"左右別々の眼の症状\" を設定できる安価なシミュレーターは、実はなかなかの発明で \"世界初\" と思われます。 別々に設定し、体験すると、かなり気持ち悪いです。 動作環境は Androidスマホ + Chrome Browser 推奨環境は Google CardBoard などのスマホをAR/VRゴーグルにするガジェットです。 ※アプリ化し、いくつかAPIとのマッシュアップも検討したのですが、まずはどなたにも簡単に体験いただきやすいWebブラウザアプリとして開発してみました。",
+      "id": "protopedia:1137",
+      "title": "ボルダリング×IoT 〜ボルダーとセッターが高め合う世界へ〜",
+      "sourceUrl": "https://protopedia.net/prototype/1137",
+      "summary": "新たな技術に挑戦します。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/edc84a49-d26a-4336-98d1-053d7dcc716f.png",
+      "mainUrl": "https://protopedia.net/pic/95c3afb9-6581-45b0-9326-0ceba9db41d9.png",
       "authors": [
-        "ひさやん@hisayan"
+        "@yoshihiromaeda"
+      ],
+      "tags": [
+        "NRIハッカソン"
+      ],
+      "status": 2,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:5",
+      "title": "KENPARIS（ケンパリス）",
+      "sourceUrl": "https://protopedia.net/prototype/5",
+      "summary": "ケンケンパって昔やりましたよね？テトリスって昔やりましたよね？",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/a7a7ae1f-5507-4c89-81c7-023aa920642e.png",
+      "authors": [
+        "ひさやん@hisayan",
+        "ピーターパーカー@peterparker",
+        "佐田幸宏@yukihirosada",
+        "山森美穂@yamamo"
+      ],
+      "tags": [
+        "micro:bit",
+        "ケンケンパ",
+        "体力勝負"
       ],
       "licenseType": "CC BY 4+"
     },
@@ -36,57 +60,39 @@
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:3676",
-      "title": "メカノによる高精度機械式ジャイロ実験台",
-      "sourceUrl": "https://protopedia.net/prototype/3676",
-      "summary": "Meccano Based High-Precision Gyroscope Platform",
+      "id": "protopedia:3351",
+      "title": "IRリモコン",
+      "sourceUrl": "https://protopedia.net/prototype/3351",
+      "summary": "エアコンの自動制御のテストとして、既製品のベッドランプのリモコンをM5StackのIRsensorで実装してみました。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/290cc5ef-dee1-41eb-9621-191bac4e384d.jpg",
+      "mainUrl": "https://protopedia.net/pic/",
       "authors": [
-        "Liem Peng Hong@liemph"
-      ],
-      "tags": [
-        "ジャイロ"
+        "えりな@erina000"
       ],
       "status": 4,
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:1142",
-      "title": "観客が試合にコミット",
-      "sourceUrl": "https://protopedia.net/prototype/1142",
-      "summary": "なんで選手交代しないんだ、 なんでそこで交代するんだ、記録がかかってるのに。 ファンはいつもやきもきするものです。 試合は監督が動かすもの？ 観戦している観客が試合にコミットする。そんな観戦の新しい**顧客体験**を提供します。",
+      "id": "protopedia:1147",
+      "title": "EEEEEカバディ",
+      "sourceUrl": "https://protopedia.net/prototype/1147",
+      "summary": "楽しいプロダクトを楽しく開発しました！",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/43957060-cc22-4a9d-90c3-f4a9c6e60db7.png",
+      "mainUrl": "https://protopedia.net/pic/a7dc4dad-ef01-48c7-b7ce-202b2a3b9c53.jpg",
       "authors": [
-        "@junokabe"
+        "@kojikumanami",
+        "Hiroyoshi Takahashi@hirotakahashi",
+        "岡田雄太@yutaokada",
+        "萩村卓也@takuyahagimura"
       ],
       "tags": [
         "NRIハッカソン"
       ],
       "status": 2,
       "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:1131",
-      "title": "COLOR BLASTER",
-      "sourceUrl": "https://protopedia.net/prototype/1131",
-      "summary": "作品概要 *** ** * ** *** **さあ、あなたの景色をゲームフィールドに。** COLOR BLASTERは身の回りにあるモノの「色」がマトになる新感覚シューティングゲームです。遊び方はシンプル。指定された色を持つモノを探し、狙いを定めてトリガーを引く、たったそれだけ。 場所を問わず、子供も大人も楽しむことができます。",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/4ab65b91-f7cd-458b-82c3-9a70a2192b0e.jpg",
-      "authors": [
-        "@HironoriSakata"
-      ],
-      "tags": [
-        "arduino",
-        "Python",
-        "Raspberry Pi"
-      ],
-      "status": 2,
-      "licenseType": "CC BY 4+"
     }
   ],
   "offspringCandidates": [
-    "mashup-000013"
+    "mashup-000031"
   ]
 }
