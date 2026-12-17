@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "lastSuccessAt": "2026-12-09T00:39:21.631Z",
-  "lastAttemptAt": "2026-12-17T10:54:31.427Z",
-  "consecutiveFailures": 2,
+  "lastAttemptAt": "2026-12-17T17:12:07.678Z",
+  "consecutiveFailures": 3,
   "aiCalls": {
     "2026-12-11": 6,
     "2026-12-12": 6,
@@ -10,7 +10,7 @@
     "2026-12-14": 6,
     "2026-12-15": 4,
     "2026-12-16": 12,
-    "2026-12-17": 9
+    "2026-12-17": 12
   },
   "lastSlot": "2026-12-09T0900JST"
 }
