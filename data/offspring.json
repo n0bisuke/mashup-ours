@@ -2754,5 +2754,68 @@
       "LINE BOT",
       "サーボ演出"
     ]
+  },
+  {
+    "id": "mashup-000047",
+    "schemaVersion": 1,
+    "title": "雪山ダブルスピン・ビールゲームステーション",
+    "summary": "スキー場の水平線に佇むポータブルステーションが、顔認証・年齢確認とTASPO決済で自動ビール注ぎを行いつつ、呼気アルコールセンサーで酔いレベルを測定し、ゲーム開始条件を満たすと回転ディスプレイがクイズや課題を提示。AIアバターが声で案内し、LEDで状態を可視化、Bluetoothでスマホとスコアを同期します。",
+    "concept": "雪山での飲み会を安全で盛り上がるイベントに変えるため、今回の装置は1台で自動ビール注ぎ、顔認証と年齢確認、酔い判定、ゲーム化を統合した次世代型飲み会ステーションです。参加者がスタンドに近づくとBeaconで検知し、内蔵のHVC‑C顔認証センサーで年齢を確認。TASPOカードをタッチすると自動でビールを注ぎ、タッチセンサーで回転ディスプレイのスタートを検知。呼気アルコールセンサーが酔いレベルをリアルタイムで測定し、一定レベルに達するとゲームが開始。サーボモーターでディスプレイが回転し、回転角度に応じて課題やクイズが提示され、AIアバターが音声で応答します。LEDインジケーターで現在の酔いレベル、スコア、次課題を可視化。Bluetooth Low Energyで同期したスマートフォンアプリへ結果を送信することで、参加者はスコアを競い合い、リラックスした雰囲気の中で交流を深めます。屋外の厳しい環境に耐える構造と、温かい飲み物を安全に楽しむための一連のオートメーションを備えることで、アウトドアでの飲み会のリスクを大幅に軽減しつつ、ゲーム化で退屈を無くします。",
+    "mechanism": "本装置はESP32を中枢に、GPS、Beacon、サーボモーター、HVC‑C顔認証センサー、TASPO決済端末、Bluetooth Low Energy、呼気アルコールセンサー、LEDインジケーター、AI音声エンジン、有限状態機械（FSM）を駆使して動作します。まず、BeaconとGPSで位置情報を取得し、心拍・呼気センサーで酔いレベルをリアルタイム測定。顔認証で年齢確認を行い、TASPOカードがタッチされると自動注ぎモーターに信号が送られ、ビールが出ます。タッチセンサーで盤面の回転を検知し、サーボモーターの角度情報をFSMに入力。アルコールレベルが所定の閾値に達するとFSMがゲーム開始状態に遷移し、ディスプレイの回転角度に応じて課題を音声で案内。LEDは酔いレベル、スコア、次課題を色分けして表示。Bluetooth LEでスマホと同期し、スコアや位置情報をアプリに送信。UDP通信で同じエリア内の他ステーションと位置情報を共有し、友人の再会を促進します。",
+    "useCases": [
+      "① スキー場のゴール、参加者がタッチ・飲むと自動でビールが注がれ、酔いレベルに応じたゲームが始まります。",
+      "② バーベキュー会場で顔認証で未成年飲酒を防止し、アルコールセンサーでゲーム開始条件を自動化。",
+      "③ 友人同士の集まりでBluetoothでスコアを共有し、ライブ競技感を演出。",
+      "④ 企業のアウトドアイベントで安全にアルコールを楽しみながらチームビルディング。",
+      "⑤ コンベンションやフェスでゲストが回転ディスプレイに乗り、リアルタイムでゲームを楽しむ。",
+      "⑥ 高山リゾートで温かい飲み物を注ぎつつ、GPSで再会ポイントを案内。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000018",
+        "trait": "SKYスピン・ビールミートアップにおける、顔認証・年齢確認、TASPO決済連携、自動ビール注ぎ装置、GPS・Beaconを用いた位置共有、AI音声アバターによる案内、回転ディスプレイのゲーム化と酔い判定画像解析を継承します。"
+      },
+      {
+        "parentId": "mashup-000013",
+        "trait": "ドリンクスピン・ゲームマスターからは、呼気アルコールセンサーで酔いレベルを測定しゲーム開始条件を設定する仕組み、サーボモーターで回転角度を取得しムーブメントを実感させるデザイン、タッチセンサーと音声入力を統合したFSM、BLEによるスコア同期、LEDで状態可視化の手法を継承しています。"
+      }
+    ],
+    "parents": [
+      "mashup-000018",
+      "mashup-000013"
+    ],
+    "generation": 4,
+    "mode": "fusion",
+    "sourceIssue": 110,
+    "slot": "2026-12-18T17",
+    "createdAt": "2026-12-18T17:40:12.443Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek, portable station standing on a snow-covered ski slope. The device is rectangular with a polished aluminum frame, featuring a large rotating disc in the center that displays colorful animated icons. A bright LED ring surrounds the disc, flashing in sync with a low-level rumble. On the left side, a small screen shows a smiling AI avatar speaking, while a button on the right engages the TASPO card reader. A subtle camera lens and microphone are visible on top. Behind, faint GPS and beacon antennas dangle, the device emits soft blue lights indicating active Bluetooth and location sharing. The background shows skis, snow, and a sun-lit mountain, conveying a festive yet safe drinking environment for adults. The image clearly shows the device’s spin, voice guide, payment interface, and LED status indicators, all in a vibrant, user-friendly layout.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000047.png",
+    "requestHash": "22ed2317fed49c8aa3fbf1ed55538e5503cf5427c9d3b2dbf056149a54f0cd5c",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "GPS",
+      "Beacon",
+      "Servo Motor",
+      "HVC‑C Face Recognition Sensor",
+      "TASPO Payment Terminal"
+    ],
+    "domains": [
+      "日常生活",
+      "アウトドア",
+      "エンターテインメント"
+    ],
+    "keywords": [
+      "自動ビール注ぎ",
+      "顔認証",
+      "酔い判定",
+      "ゲーム化",
+      "GPS共有",
+      "Bluetooth連携",
+      "LED表示"
+    ]
   }
 ]
