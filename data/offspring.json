@@ -2880,5 +2880,68 @@
       "視覚障害者対応",
       "AIアバター"
     ]
+  },
+  {
+    "id": "mashup-000049",
+    "schemaVersion": 1,
+    "title": "ジロスピン・ミートアップデバイス",
+    "summary": "ハンドスピンで飲料を自動注ぎ、ジャイロセンサーで姿勢安定化、顔認証とAIアバターによる交流を組み合わせ、アウトドアや祭典で安全に友人と再会するインタラクティブ飲料ステーション。",
+    "concept": "ジロスピン・ミートアップデバイスは、ハンドスピンとジャイロセンサーを組み合わせたユニークな飲料ディスペンサーです。ユーザーは軽量のポータブルデバイスを手に取り、手を回すと内蔵サーボモーターが自動でノンアルコール飲料を注ぎます。デバイスは姿勢センサーとジャイロを使って傾きや振動を検知し、アウトドア環境でも正確に動作します。顔認証センサーにより年齢確認を行い、AIアバターが音声で挨拶・案内を実施。さらにLINE Beaconで近隣参加者を検知し、友人リストをリアルタイムで提案。スマートフォンと連携したゲーム化により、集まり場所の提案や仮想ショップでの報酬表示を行い、自然な交流と安全意識の向上を促します。",
+    "mechanism": "デバイスはESP32マイクロコントローラを中心に構成され、HVC‑C顔認証センサーでユーザーを認証。サーボモーターと液晶ディスプレイを備え、手のスピン回転数とジャイロデータをプロセッサが解析。AIアバターエンジンはGPUで音声応答を生成し、スピーカーから出力。LINE BeaconアンテナとBluetoothで距離取得・データ送信。スマートフォンカメラ映像はAI酔い判定モデルで解析し、TLS暗号化で安全にサーバーへ送信。サーバーはゲームスコアと集合ポイントを計算し、仮想ショップでの報酬を提供。",
+    "useCases": [
+      "アウトドアフェスでの自動飲料注ぎと友人再会案内",
+      "山岳トレッキング中に姿勢管理と安全ミーティングポイント提案",
+      "屋内イベントでハンドスピンゲームと仮想報酬取得",
+      "飲料ストック不足時に自動リサプライ連携",
+      "社交イベントで顔認証と年齢確認のコンビニエンス向上",
+      "ゲーム化で若年層のアウトドア参加促進"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000007",
+        "trait": "ハンドスピンによる飲料自動注ぎ、顔認証で年齢判定、AIアバターによる音声応答、LINE Beaconで位置共有と友人リスト生成、LCDディスプレイに情報表示。"
+      },
+      {
+        "parentId": "mashup-000008",
+        "trait": "ジャイロセンサーで姿勢データ取得、Bluetoothによる姿勢送信、LINE BeaconでRSSI距離取得、AI酔い判定、BOTによる集合ポイント算出、ゲームスコア化と仮想ショップ報酬。"
+      }
+    ],
+    "parents": [
+      "mashup-000007",
+      "mashup-000008"
+    ],
+    "generation": 3,
+    "mode": "fusion",
+    "sourceIssue": 113,
+    "slot": "2026-12-19T21",
+    "createdAt": "2026-12-19T21:11:12.126Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A portable, futuristic beverage dispensing device shaped like a rotating cup mounted on a trekking pole. The device has a clear glass container, a small LED panel showing a holographic AI avatar speaking, a camera module for facial recognition, a gyroscope sensor, and a Bluetooth beacon antenna. It is set against a mountain trail with hikers in the background, holding the device and smiling. The scene shows the device automatically pouring a drink as the user spins it, with a digital interface displaying a friend list, score, and virtual shop rewards. The design is sleek, metallic with transparent panels, and exudes a tech-savvy, outdoor-friendly vibe.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000049.png",
+    "requestHash": "4d4eb555f31cdc57d60c96a874157d134aa2a1c0f91325c56948a858c57d2373",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "HVC-C顔認証センサー",
+      "LINE Beaconアンテナ",
+      "Bluetooth",
+      "AIアバターエンジンGPU",
+      "サーボモーター"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント"
+    ],
+    "keywords": [
+      "飲料自動注ぎ",
+      "顔認証",
+      "位置共有",
+      "ジャイロセンサー",
+      "AIアバター",
+      "ゲーム報酬",
+      "安全管理",
+      "友人再会"
+    ]
   }
 ]
