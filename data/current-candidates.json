@@ -1,42 +1,10 @@
 {
   "schemaVersion": 1,
-  "slot": "2026-12-19T0830",
-  "generatedAt": "2026-12-19T08:41:35.337Z",
-  "nextSlot": "2026-12-19T0845",
+  "slot": "2026-12-19T1430",
+  "generatedAt": "2026-12-19T14:44:26.126Z",
+  "nextSlot": "2026-12-19T1445",
   "source": "data/sample-prototypes.json",
   "candidates": [
-    {
-      "id": "protopedia:3",
-      "title": "おしゃべりパパ人形",
-      "sourceUrl": "https://protopedia.net/prototype/3",
-      "summary": "子どもが喜んでくれて、遊んでくれたら目的達成！ 小さな子どものための電子工作",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/838b69fe-fc94-4807-b6a5-223068816f9c.jpg",
-      "authors": [
-        "@erikosakashita",
-        "ひさやん@hisayan"
-      ],
-      "tags": [
-        "mash"
-      ],
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:3676",
-      "title": "メカノによる高精度機械式ジャイロ実験台",
-      "sourceUrl": "https://protopedia.net/prototype/3676",
-      "summary": "Meccano Based High-Precision Gyroscope Platform",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/290cc5ef-dee1-41eb-9621-191bac4e384d.jpg",
-      "authors": [
-        "Liem Peng Hong@liemph"
-      ],
-      "tags": [
-        "ジャイロ"
-      ],
-      "status": 4,
-      "licenseType": "CC BY 4+"
-    },
     {
       "id": "protopedia:1123",
       "title": "寝かしつけ時に帰宅回避Bot",
@@ -54,39 +22,75 @@
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:12",
-      "title": "DrunkenMaster byDrunker5",
-      "sourceUrl": "https://protopedia.net/prototype/12",
-      "summary": "お酒の場を楽しくするゲームです。酔っ払ってないとゲームはできません。",
+      "id": "protopedia:1140",
+      "title": "BlindGolf",
+      "sourceUrl": "https://protopedia.net/prototype/1140",
+      "summary": "ナイスショット!",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/88dc4f01-de60-4ad9-969c-a6f31f48451d.png",
+      "mainUrl": "https://protopedia.net/pic/1effacab-d5f9-46da-9f0b-04e4173e223f.jpg",
       "authors": [
-        "@yuukankin",
-        "ひさやん@hisayan",
-        "佐田幸宏@yukihirosada"
+        "@eigokainai",
+        "@kazumayasuda",
+        "@kendoi",
+        "@takerusunahase"
+      ],
+      "tags": [
+        "NRIハッカソン"
+      ],
+      "status": 2,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:9",
+      "title": "ゆずったー 〜新たなつり革を創造する〜",
+      "sourceUrl": "https://protopedia.net/prototype/9",
+      "summary": "おばあちゃんに優しい乗り物とは何か、 そんなコンセプトで、作品を作りました。 ＊ おばあちゃんがつり革に掴まる → 座っている誰か一人の座席がブルブルッ！！ → 思わず立ち上がります → 「譲り」 → 「日本も捨てたもんじゃないねぇ、ありがとう」と「譲られる」 そんな、おもてなしを実現します。 ※ 構想の過程で、つり革のコミュニケーション能力の高さに気づき、 パーソナルメディアとしてのつり革の可能性に目覚めました。 （「あと何駅で降りるかを震えで伝える」「今日ヒマなら飲み行かない？と、呼びかける」とか。） でもそれは、未来の話。 ここでは、その第一歩、今回作ったものについて。 《登場人物》 1. おばあちゃん 2. つり革＋温湿度センサ＋BLEモジュール powered by Konashi + Uzuki (MACNICA) 3. iPhone 4. Mac Book Air 5. IDCFサーバ 6. MyThings by Yahoo! 7. LittleBit （Arduinoボード含む） 8. テクタイルデバイス（音→震え） 9. 善意の第三者（ゆずってくれる人たち） 《流れ詳細》 a. おばあちゃんがつり革に掴まると、温度が計測されます → このデータは無線でiPhoneに飛びます b. 温度が一定以上になると、IDCFサーバにMyThingsのトリガーとして記録されま…",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/cab3aa3d-de0a-45a1-a872-8722f59ad8dd.jpg",
+      "authors": [
+        "ひさやん@hisayan"
+      ],
+      "tags": [
+        "arduino",
+        "Bluetooth",
+        "ショッカソン2015",
+        "社会課題を解決するデザイン"
       ],
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:6",
-      "title": "スキー場での「会えない」を解決し「会いたい」を叶える雪山BOT with LINE Beacon",
-      "sourceUrl": "https://protopedia.net/prototype/6",
-      "summary": "全力でハッカソン！1%のアイデアと99%の実証実験！！",
+      "id": "protopedia:1137",
+      "title": "ボルダリング×IoT 〜ボルダーとセッターが高め合う世界へ〜",
+      "sourceUrl": "https://protopedia.net/prototype/1137",
+      "summary": "新たな技術に挑戦します。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/09de39fd-554f-4c27-bc72-4f80267d9150.jpg",
+      "mainUrl": "https://protopedia.net/pic/95c3afb9-6581-45b0-9326-0ceba9db41d9.png",
       "authors": [
-        "ひさやん@hisayan",
-        "佐田幸宏@yukihirosada"
+        "@yoshihiromaeda"
       ],
       "tags": [
-        "LINE Beacon",
-        "ゲレンデ",
-        "新幹線"
+        "NRIハッカソン"
+      ],
+      "status": 2,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:10",
+      "title": "また、会いに行きたくなるビアサーバー by No Beer No Life",
+      "sourceUrl": "https://protopedia.net/prototype/10",
+      "summary": "若者の飲み文化をつくるため、舞い降りたビアサーバーバーチャルアイドル。 若者はお金がないのです。だから飲みに行きけないのです。 居酒屋よりも安く楽しめる「コンビニ飲み」の文化をつくる仕組みです。 ビアサーバーにバーチャルアイドル（売り子）がついて、お話しします。 (HVC-C認識) 誰かが前を通ったら、「冷えてますよ、飲みませんか？」と声をかけ（人体検出） ビアサーバー側を向いたら、「おにいさん、よってってよ〜」（性別・世代認識） 20歳未満には売ってはいけないので、 TASPOをつかって、シャリーン。するとビールを注ぎます（ここの機械連携は未実装） ↑もちろん、TASPOの電子マネーで決済も完了します。 コンビニ店員さんの手をわずらわせることなく、ビアサーバーがコンビニに。 セブンイレブンがコーヒードリッパーで、とてつもなく売上を上げたように、 ビアサーバーもいきますよ！ たのしいアイドルと共に、ビアサーバーを全国展開します。 参考URL:",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/a7112b01-07ad-4508-ba8a-ebd074a53386.png",
+      "authors": [
+        "@erikosakashita",
+        "kazu@kazu2112",
+        "TakuKobayashi@takukobayashi",
+        "ひさやん@hisayan"
       ],
       "licenseType": "CC BY 4+"
     }
   ],
   "offspringCandidates": [
-    "mashup-000013"
+    "mashup-000021"
   ]
 }
