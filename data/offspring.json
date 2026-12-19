@@ -2817,5 +2817,68 @@
       "Bluetooth連携",
       "LED表示"
     ]
+  },
+  {
+    "id": "mashup-000048",
+    "schemaVersion": 1,
+    "title": "ハプティック・エコー山岳VRラン＆バー体験",
+    "summary": "音響誘導とハプティックフィードバックで安全に山岳ランニングやゴルフを楽しみながら、センサーとAIが自動で飲料を注ぎ、LINE連携で友人とリアルタイム共有できる、視覚障害者も参加できる社交型VR体験。",
+    "concept": "本発明は、山岳VRランニングクエストとエコーゴルフ・ソーシャルバーの優れた要素を統合し、アウトドアと社交場を一体化した新感覚のVRエンターテインメントを実現する。ユーザーは高性能VRヘッドセットを装着し、付属のハプティックバックパックから走行中の振動やゴルフスイングのフィードバックを受ける。BLEビーコンで実際の山道やゴルフコース上の位置がリアルタイムに取得され、音響誘導に反映される。さらに、ESP32ベースのマイクロコントローラと付属ドリンクディスペンサーが連携し、ユーザーが手スピンや音声で選んだ飲料を自動注ぎ、LCDディスプレイに飲料情報とゲーム進行を表示。AIアバターが音声でコース案内と飲料紹介を行い、顔認証で年齢確認や個別の酔いレベルを推定し、難易度調整や安全確認を行う。LINE Messaging APIと連携して、走行距離、心拍数、飲料消費量を友人と共有し、リーダーボードや安全確認メッセージを送信。システムは低消費電力設計と3Dプリント軽量ボディで持ち運びやすく、屋外イベントやバー施設での設置も可能。視覚障害者は音響誘導のみで安全に走行・スイングでき、酔い状態時には自動でゲーム難易度を下げる。全体として、アウトドア活動と社交飲料体験を自然に結びつけ、アクティブな日常生活を楽しく、安全にサポートする。",
+    "mechanism": "1. 位置情報取得：BLEビーコンとGPSにより、ユーザーの正確な位置をリアルタイムで取得。2. センサーデータ統合：スマホ・ウェアラブルから心拍数・歩幅・酔いレベルをNode.jsサーバーへ送信。3. 音響誘導生成：AI音声合成で、山道の音やゴルフホールの案内を動的に構築。4. ハプティックフィードバック：専用バックパックが走行加速度・スイング勢いに応じて振動を送信。5. 自動飲料注ぎ：ESP32が手スピン・音声コマンドを解析し、サーボモーターでボトルを操作。LCDに飲料と進行情報を表示。6. AIアバター案内：GPUベースのAIがユーザーの走行状況と酔いレベルを判定し、難易度調整や安全メッセージを音声で誘導。7. LINE連携：LINE Beaconで友人リストと位置共有し、進捗データをLINE Botへ送信。サーバーは全データを統合し、リアルタイムでスコア・安全確認メッセージを配信。8. 安全機能：酔い検知で音量を下げ、障害物検知で音響障害物警告、緊急時はLINEで家族へ通知。9. データ保護：顔認証と暗号化通信で個人情報を保護。",
+    "useCases": [
+      "1. 山岳ランナーの安全確保：音響誘導で視覚障害者も走行し、酔いレベルに応じて難易度を自動調整。",
+      "2. バーでのゴルフイベント：参加者がVRゴルフを楽しみながら、手スピンで飲料を選択し自動注ぎ。",
+      "3. 会社のチームビルディング：社員がハプティックVRを通じて共同でゴルフをプレイし、LINEでリーダーボードを共有。",
+      "4. 観光地のアクティビティ：観光客が山岳コースをVRで体験し、同時に地元ドリンクを自動で試飲。",
+      "5. 視覚障害者の社交イベント：音響誘導と飲料自動注ぎで視覚障害者が安心して楽しめる社交空間。",
+      "6. 健康促進プログラム：ジョギング後にVRゴルフでリラックスし、心拍データと飲料摂取量を健康管理アプリに同期。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000010",
+        "trait": "本発明は、山岳VRランニングクエスト・アラートBOTから位置情報取得（BLEビーコン・GPS）、音響誘導・ハプティックフィードバック、酔いレベルに応じた難易度調整、LINE Messaging APIによる安全確認とスコア共有、心拍・歩幅データ統合を継承し、視覚障害者向けの安全な走行とゲーム性を保持している。"
+      },
+      {
+        "parentId": "mashup-000025",
+        "trait": "本発明は、エコーゴルフ・ソーシャルバーからVRヘッドセットの音響誘導・モーションセンサー、ESP32ベースのマイクロコントローラとサーボモーター駆動の自動飲料注ぎ、AIアバター音声案内、顔認証による年齢確認・酔いレベル推定、LINE Beaconによる位置共有、低電力設計と軽量ボディを採用し、視覚障害者も含めた社交型VRゴルフ体験を一体化している。"
+      }
+    ],
+    "parents": [
+      "mashup-000010",
+      "mashup-000025"
+    ],
+    "generation": 4,
+    "mode": "fusion",
+    "sourceIssue": 111,
+    "slot": "2026-12-19T01",
+    "createdAt": "2026-12-19T01:12:27.187Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek portable VR system featuring a headset, a haptic backpack for vibration feedback, and a wearable drink dispenser with servo motors. The setup includes a low-power ESP32 controller and an LCD display on a lightweight, 3D-printed case. In the background, a scenic mountain trail merges into a modern outdoor bar, with guests running and sipping beverages while AI avatars guide them through the course. Audio cues and tactile vibrations are visible in motion lines, and a LINE interface displays real-time progress and friends’ positions.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000048.png",
+    "requestHash": "627ad0c981132b5413566872f4d5cfc1a37b722aa10e545a8c68028c10d8108c",
+    "requesterAuto": true,
+    "technologies": [
+      "BLE",
+      "VRヘッドセット",
+      "ハプティックバックパック",
+      "Node.jsサーバー",
+      "LINE Messaging API",
+      "ESP32"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "音響誘導",
+      "VR",
+      "ハプティック",
+      "自動飲料注ぎ",
+      "LINE連携",
+      "安全ナビゲーション",
+      "視覚障害者対応",
+      "AIアバター"
+    ]
   }
 ]
