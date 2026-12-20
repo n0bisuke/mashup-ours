@@ -418,5 +418,12 @@
     "status": "resolved",
     "at": "2026-12-19T21:11:12.126Z",
     "attempts": 1
+  },
+  "114": {
+    "issue": 114,
+    "status": "failed",
+    "reason": "発明の生成に失敗しました: AIの出力にJSONオブジェクトがありません",
+    "at": "2026-12-20T07:57:52.868Z",
+    "attempts": 1
   }
 }
