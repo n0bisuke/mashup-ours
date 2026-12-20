@@ -1,53 +1,77 @@
 {
   "schemaVersion": 1,
-  "slot": "2026-12-20T2030",
-  "generatedAt": "2026-12-20T20:42:29.468Z",
-  "nextSlot": "2026-12-20T2045",
+  "slot": "2026-12-20T2345",
+  "generatedAt": "2026-12-20T23:57:05.654Z",
+  "nextSlot": "2026-12-21T0000",
   "source": "data/sample-prototypes.json",
   "candidates": [
     {
-      "id": "protopedia:9",
-      "title": "ゆずったー 〜新たなつり革を創造する〜",
-      "sourceUrl": "https://protopedia.net/prototype/9",
-      "summary": "おばあちゃんに優しい乗り物とは何か、 そんなコンセプトで、作品を作りました。 ＊ おばあちゃんがつり革に掴まる → 座っている誰か一人の座席がブルブルッ！！ → 思わず立ち上がります → 「譲り」 → 「日本も捨てたもんじゃないねぇ、ありがとう」と「譲られる」 そんな、おもてなしを実現します。 ※ 構想の過程で、つり革のコミュニケーション能力の高さに気づき、 パーソナルメディアとしてのつり革の可能性に目覚めました。 （「あと何駅で降りるかを震えで伝える」「今日ヒマなら飲み行かない？と、呼びかける」とか。） でもそれは、未来の話。 ここでは、その第一歩、今回作ったものについて。 《登場人物》 1. おばあちゃん 2. つり革＋温湿度センサ＋BLEモジュール powered by Konashi + Uzuki (MACNICA) 3. iPhone 4. Mac Book Air 5. IDCFサーバ 6. MyThings by Yahoo! 7. LittleBit （Arduinoボード含む） 8. テクタイルデバイス（音→震え） 9. 善意の第三者（ゆずってくれる人たち） 《流れ詳細》 a. おばあちゃんがつり革に掴まると、温度が計測されます → このデータは無線でiPhoneに飛びます b. 温度が一定以上になると、IDCFサーバにMyThingsのトリガーとして記録されま…",
+      "id": "protopedia:1147",
+      "title": "EEEEEカバディ",
+      "sourceUrl": "https://protopedia.net/prototype/1147",
+      "summary": "楽しいプロダクトを楽しく開発しました！",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/cab3aa3d-de0a-45a1-a872-8722f59ad8dd.jpg",
+      "mainUrl": "https://protopedia.net/pic/a7dc4dad-ef01-48c7-b7ce-202b2a3b9c53.jpg",
       "authors": [
-        "ひさやん@hisayan"
+        "@kojikumanami",
+        "Hiroyoshi Takahashi@hirotakahashi",
+        "岡田雄太@yutaokada",
+        "萩村卓也@takuyahagimura"
       ],
       "tags": [
-        "arduino",
-        "Bluetooth",
-        "ショッカソン2015",
-        "社会課題を解決するデザイン"
+        "NRIハッカソン"
+      ],
+      "status": 2,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:3351",
+      "title": "IRリモコン",
+      "sourceUrl": "https://protopedia.net/prototype/3351",
+      "summary": "エアコンの自動制御のテストとして、既製品のベッドランプのリモコンをM5StackのIRsensorで実装してみました。",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/",
+      "authors": [
+        "えりな@erina000"
+      ],
+      "status": 4,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:5",
+      "title": "KENPARIS（ケンパリス）",
+      "sourceUrl": "https://protopedia.net/prototype/5",
+      "summary": "ケンケンパって昔やりましたよね？テトリスって昔やりましたよね？",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/a7a7ae1f-5507-4c89-81c7-023aa920642e.png",
+      "authors": [
+        "ひさやん@hisayan",
+        "ピーターパーカー@peterparker",
+        "佐田幸宏@yukihirosada",
+        "山森美穂@yamamo"
+      ],
+      "tags": [
+        "micro:bit",
+        "ケンケンパ",
+        "体力勝負"
       ],
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:3",
-      "title": "おしゃべりパパ人形",
-      "sourceUrl": "https://protopedia.net/prototype/3",
-      "summary": "子どもが喜んでくれて、遊んでくれたら目的達成！ 小さな子どものための電子工作",
+      "id": "protopedia:2042",
+      "title": "ケッセ鬼を滅するMRチャンバラ運動アプリ",
+      "sourceUrl": "https://protopedia.net/prototype/2042",
+      "summary": "刀を振り回すチャンバラゲームによって有酸素運動を日々行い、減量を支援します。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/838b69fe-fc94-4807-b6a5-223068816f9c.jpg",
+      "mainUrl": "https://protopedia.net/pic/1e83aa14-13a5-4df4-a9e7-a559122dd98e.png",
       "authors": [
-        "@erikosakashita",
-        "ひさやん@hisayan"
+        "HideG@hideg"
       ],
       "tags": [
-        "mash"
-      ],
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:93",
-      "title": "ドライブメモ for くるくるピ",
-      "sourceUrl": "https://protopedia.net/prototype/93",
-      "summary": "ドライブ中の気になる場所を見つけた時にくるくるピっと記録する 。",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/bf6338ec-5205-413a-bbaf-2239b34fae07.png",
-      "authors": [
-        "ひで@blue_islands"
+        "MagicLeap",
+        "MR",
+        "ゲーミフィケーション",
+        "呼吸"
       ],
       "status": 4,
       "licenseType": "CC BY 4+"
@@ -66,22 +90,9 @@
         "クラッピーチャレンジ"
       ],
       "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:3351",
-      "title": "IRリモコン",
-      "sourceUrl": "https://protopedia.net/prototype/3351",
-      "summary": "エアコンの自動制御のテストとして、既製品のベッドランプのリモコンをM5StackのIRsensorで実装してみました。",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/",
-      "authors": [
-        "えりな@erina000"
-      ],
-      "status": 4,
-      "licenseType": "CC BY 4+"
     }
   ],
   "offspringCandidates": [
-    "mashup-000046"
+    "mashup-000011"
   ]
 }
