@@ -44,11 +44,11 @@
       "estimatedNeurons": 1480
     },
     "2026-12-21": {
-      "textCalls": 3,
+      "textCalls": 6,
       "imageCalls": 0,
-      "inputTokens": 8226,
-      "outputTokens": 7500,
-      "estimatedNeurons": 354
+      "inputTokens": 16452,
+      "outputTokens": 15000,
+      "estimatedNeurons": 708
     }
   }
 }
