@@ -2943,5 +2943,69 @@
       "安全管理",
       "友人再会"
     ]
+  },
+  {
+    "id": "mashup-000050",
+    "schemaVersion": 1,
+    "title": "SkiFusion ARビール & ステーション座席管理システム",
+    "summary": "スキー場でAR映像と自動ビール注ぎを提供し、ウェアラブルによる座席占有検知と位置共有で友人と合流をスムーズにする統合システムです。",
+    "concept": "SkiFusion ARビール & ステーション座席管理システムは、スキー場内での快適かつ安全な飲酒体験とスムーズな合流を実現します。利用者は専用ウェアラブルとAR対応ヘルメットを装着し、スキーリフトの座席情報や友人の位置をリアルタイムで確認。座席が満席になると振動で譲り合いを促し、LINE Botを通じて合流ポイントや乗車予定を提案。さらに、顔認証と年齢確認を行い、暗黙のアルコールセンサーで自動ビール注ぎをトリガー。AR投影はヘルメットに映し出され、ビールの蒸気や雪晶のエフェクトが視覚的に楽しめる。ボタン一つでLEDとサーボでビールがカップへ注がれ、LCDに残量情報を表示。音声認識でテーマ切替も可能。システムはBLBeaconで位置情報を共有し、マップ上に座席空き情報を可視化。友人と共有リンクを生成し、遠隔地の再会もスムーズに。冬のアウトドアイベントにおけるエンターテインメントと実用性を両立し、家族や友人との思い出作りをサポートします。",
+    "mechanism": "ウェアラブルはArduinoとBLEモジュールで温度センサと座席占有センサを組み合わせ、リアルタイムでBLE Beaconへ座席状態を送信。同期サーバーはクラウド上で座席データを集約し、LINE Bot APIで座席空き情報と合流ポイントをユーザーに通知。振動アクチュエータは座席が埋まるとユーザーに譲り合いを促す。ARヘルメットはESP32 MCUとOpenGL ESベースARライブラリを搭載し、顔認証センサーで年齢確認。TASPO決済端末とアルコールセンサーで飲酒量を測定し、超過しない範囲内で自動ビール注ぎをサーボモータで制御。LED配列はビール注ぎ開始を照明で告知。音声認識ライブラリによりユーザーは音声でARテーマを切替可能。同期サーバーはBLE Beaconから位置情報を受信し、スキーリフト座席の空き情報と組み合わせてマップ上で可視化。全デバイスは低消費電力設計で、スキー場内の電力制限を考慮した設計。",
+    "useCases": [
+      "1. スキー場の初日のシーズンオープン時、ウェアラブルで友人の位置をリアルタイムで取得し、空席情報に基づく合流ポイントをLINE Botが提示。",
+      "2. スキーリフトに乗る前にスマートヘルメットのARスクリーニングで自動ビールの注ぎをトリガーし、飲み物がコースに持ち込めない問題を解決。",
+      "3. ビールのアルコール濃度が設定値を超えるとArduino側で自動注ぎ停止し、LINE通知で注意喚起。",
+      "4. スキー場内のイベントで、ARアートがスキー装備に映し出され、参加者同士がバーチャルな飲酒記念写真を撮影。",
+      "5. 友人が遠隔地にいる場合、BLE Beaconで位置共有し、LINE Botが再会スポットを提案。",
+      "6. 家族連れが一緒にリフトに乗る際、座席占有検知で空席を即時共有し、親同士の譲り合いを促す。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000022",
+        "trait": "座席占有検知、振動・音で譲り合い促進、BLE BeaconとLINE Beaconによる位置検知、座席空き情報の可視化・共有リンク生成、LINE BOTによる合流ポイント提案・通知を継承。"
+      },
+      {
+        "parentId": "mashup-000041",
+        "trait": "顔認証と年齢確認、TASPO決済とアルコールセンサーで自動ビール注ぎトリガー、3軸ジャイロ・加速度計でモーション検知、LED・サーボ演出、OpenGL ESベースARライブラリでリアルタイムAR投影、LINE Botによる位置共有・再会スポット提案、低消費電力ESP32で統合。"
+      }
+    ],
+    "parents": [
+      "mashup-000022",
+      "mashup-000041"
+    ],
+    "generation": 6,
+    "mode": "fusion",
+    "sourceIssue": 123,
+    "slot": "2026-12-26T10",
+    "createdAt": "2026-12-26T10:54:46.699Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A skier wearing a sleek, AR-enabled helmet with a holographic projection of a beer mug and festive graphics, standing beside a compact automatic beer dispenser that glows with LED lights and features a built-in face recognition scanner. In the background, a ski lift seat is highlighted with a blinking light, and a translucent map overlay shows nearby friends' locations, all set against a snowy mountain scene. The design showcases vibrant AR visuals, motion sensors, and integrated BLE beacon connectivity, conveying a futuristic, engaging outdoor beverage and seat management experience.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000050.png",
+    "requestHash": "870ca2ca81895ccd4314f9a3e0889a56e5c80a470279a42c3cbaa3653141440e",
+    "requesterAuto": true,
+    "technologies": [
+      "BLE",
+      "ESP32",
+      "Arduino",
+      "OpenGL ES",
+      "LINE Bot API",
+      "LED"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "自動ビール注ぎ",
+      "AR投影",
+      "座席占有検知",
+      "振動通知",
+      "LINE統合",
+      "顔認証",
+      "位置共有",
+      "モーションセンサー"
+    ]
   }
 ]
