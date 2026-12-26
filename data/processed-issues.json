@@ -487,5 +487,11 @@
     "status": "resolved",
     "at": "2026-12-26T10:54:46.699Z",
     "attempts": 2
+  },
+  "124": {
+    "issue": 124,
+    "status": "resolved",
+    "at": "2026-12-26T16:49:28.339Z",
+    "attempts": 1
   }
 }

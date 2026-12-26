@@ -3007,5 +3007,68 @@
       "位置共有",
       "モーションセンサー"
     ]
+  },
+  {
+    "id": "mashup-000051",
+    "schemaVersion": 1,
+    "title": "SpinKenパズルキャプセル",
+    "summary": "手で回すハンドスピナーと数式パズルを融合した、音声とサーボで反応する対話型絵パズル機。回転する円盤上に配置された Tetris ブロックは、KenKen の数式ルールを満たすと消滅し、子供の論理的思考と運動感覚を同時に育む。",
+    "concept": "SpinKenパズルキャプセルは、子供向けに設計された小型ハンドメイドデバイス。手で回すことで円盤の 3×3 セグメントが回転し、各セグメントに表示される Tetris 形状のブロックが動きやすくなる。ユーザーはブロックを適切に配置して行・列の KenKen ルール（加算・乗算・減算・除算）を満たせば、サーボモーターがブロックを揺らし、音声で「クリア！」と応答する。さらに、声で「回転」「消去」と指示するとマイクで受け取り、デバイスが自動で回転や消去を実行。オリジナルのタッチセンサーで、手の回転力や触れた位置を検知し、リアルタイムでフィードバック。ゲーム進行は小型 OLED でスコアと残り回数が表示され、Bluetooth LE でスマートフォンと連携してデータを記録。利用シーンとしては、家庭での親子一緒に遊ぶ時間、学習塾で数式練習、休憩時のリラックスタイム、夏休みの工作教室での創造性発揮など、多岐にわたる。",
+    "mechanism": "デバイスは ESP32 マイクロコントローラを中心に構成され、内蔵サーボモーターで回転盤を補助し、タッチセンサーとマイクで入力を取得。回転盤は高精度の軸とギアで滑らかな回転を実現し、 Tetris ブロックはプラスチックスロットに固定。ユーザーが回転させると、センサが回転角度を検出し、ブロックの向きが変わる。画面表示は OLED でリアルタイムに行・列の数式状態を表示。音声応答は小型スピーカーによりリアルタイムで実行。動作は FSM（状態機械）で管理し、回転・音声・タッチ各入力を統合。ゲームロジックは ESP32 内の Arduino スケッチで KenKen の算術評価と Tetris のライン消去を同時実行。",
+    "useCases": [
+      "1. 親子で家で遊ぶ際に、子どもが手で回転させながら数式スキルを楽しく学ぶ。",
+      "2. 学習塾で簡易的な数式練習ツールとして、ブロック回転で問題を視覚化。",
+      "3. 教室の休憩時間にリラックス効果を期待し、音声と動きでストレス緩和。",
+      "4. 小規模な創作教室で子どもに手作業とプログラミングの基本を教える教材として使用。",
+      "5. コピーライトのある Tetris ブロックを使用したオリジナルのゲームイベントで、参加者が協力して回転と数式を解く。",
+      "6. スマートフォンと連携してデータをクラウドへ送信し、長期的な学習記録として活用。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "protopedia:5",
+        "trait": "KENPARIS からは KenKen の数式ルールと Tetris ブロックの落下・消去メカニクスを採用し、プレイヤーが数式的思考とリズム感を同時に楽しめるゲーム性を継承。"
+      },
+      {
+        "parentId": "mashup-000002",
+        "trait": "パパスピン からは手で回すハンドスピナーの滑らかな回転機構、ESP32 ベースの低消費電力制御、サーボモーターによる動作応答、タッチセンサーと音声入力を統合したインタラクティブ体験を継承。"
+      }
+    ],
+    "parents": [
+      "protopedia:5",
+      "mashup-000002"
+    ],
+    "generation": 2,
+    "mode": "fusion",
+    "sourceIssue": 124,
+    "slot": "2026-12-26T16",
+    "createdAt": "2026-12-26T16:49:28.339Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek, child-friendly handheld game device shaped like a spinning wheel, matte white body with bright orange accents. The central rotating disk features 9 glowing segments arranged in a 3x3 grid, each segment housing a colorful Tetris block. Around the disk is a touch-sensitive rim and a small microphone. From the top, a small servo arm extends, waving a tiny puppet. A tiny OLED display on the side shows a score counter, and the whole unit emits a soft LED glow. In the background, a playful classroom setting with children holding the device and smiling, while a teacher watches. The scene highlights the device’s vibrant colors, interactive motion, and educational vibe, all captured in a crisp, high-resolution illustration. The prompt includes details of the spinning motion, the responsive servo arm, the touch surface, and the clear view of Tetris blocks within the grid, showcasing the fusion of puzzle logic and physical play. The illustration should convey energy and curiosity, making the device appear inviting for both learning and fun.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000051.png",
+    "requestHash": "90707b1bba1b052c9c85fabcf207c0007900b083f5382b44be0848f7a8934082",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "Servo Motor",
+      "Touch Sensor",
+      "Microphone",
+      "Bluetooth Low Energy",
+      "OLED Display"
+    ],
+    "domains": [
+      "教育・学習",
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "インタラクティブ",
+      "数式パズル",
+      "回転機構",
+      "音声応答",
+      "子供向け",
+      "手触り体験",
+      "学習玩具"
+    ]
   }
 ]
