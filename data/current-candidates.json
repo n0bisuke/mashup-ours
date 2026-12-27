@@ -1,10 +1,28 @@
 {
   "schemaVersion": 1,
-  "slot": "2026-12-27T0215",
-  "generatedAt": "2026-12-27T02:27:34.930Z",
-  "nextSlot": "2026-12-27T0230",
+  "slot": "2026-12-27T0915",
+  "generatedAt": "2026-12-27T09:21:30.745Z",
+  "nextSlot": "2026-12-27T0930",
   "source": "data/sample-prototypes.json",
   "candidates": [
+    {
+      "id": "protopedia:4",
+      "title": "Pour or Drink",
+      "sourceUrl": "https://protopedia.net/prototype/4",
+      "summary": "一瞬で仲良くなれます。",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/ddf1faf1-faf5-4a70-b079-c0a0b5b9644a.jpg",
+      "authors": [
+        "ひさやん@hisayan",
+        "佐田幸宏@yukihirosada",
+        "鈴木まなみ@rin2tree"
+      ],
+      "tags": [
+        "ノーコード",
+        "飲み会が盛り上がる"
+      ],
+      "licenseType": "CC BY 4+"
+    },
     {
       "id": "protopedia:18",
       "title": "ハンドクラッピナー",
@@ -21,46 +39,33 @@
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:8",
-      "title": "Project Musha 視覚障害体験AR",
-      "sourceUrl": "https://protopedia.net/prototype/8",
-      "summary": "健常者にとって全盲は両目を閉じることで体感できますが、 視野狭窄や色盲がどの程度生活しづらいかは想像しにくいです。 それらをARで体験できるように、プロトタイプをつくりました。 \"左右別々の眼の症状\" を設定できる安価なシミュレーターは、実はなかなかの発明で \"世界初\" と思われます。 別々に設定し、体験すると、かなり気持ち悪いです。 動作環境は Androidスマホ + Chrome Browser 推奨環境は Google CardBoard などのスマホをAR/VRゴーグルにするガジェットです。 ※アプリ化し、いくつかAPIとのマッシュアップも検討したのですが、まずはどなたにも簡単に体験いただきやすいWebブラウザアプリとして開発してみました。",
+      "id": "protopedia:2500",
+      "title": "M5StickVで金のウンコを動かしてガキを驚かす",
+      "sourceUrl": "https://protopedia.net/prototype/2500",
+      "summary": "Let's make a demo that will surprise the kid who was sucked by the poop!",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/edc84a49-d26a-4336-98d1-053d7dcc716f.png",
+      "mainUrl": "https://protopedia.net/pic/55a484aa-716f-45a7-9b7d-878a4409f35f.jpg",
       "authors": [
-        "ひさやん@hisayan"
-      ],
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:5",
-      "title": "KENPARIS（ケンパリス）",
-      "sourceUrl": "https://protopedia.net/prototype/5",
-      "summary": "ケンケンパって昔やりましたよね？テトリスって昔やりましたよね？",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/a7a7ae1f-5507-4c89-81c7-023aa920642e.png",
-      "authors": [
-        "ひさやん@hisayan",
-        "ピーターパーカー@peterparker",
-        "佐田幸宏@yukihirosada",
-        "山森美穂@yamamo"
+        "kinneko@kinneko"
       ],
       "tags": [
-        "micro:bit",
-        "ケンケンパ",
-        "体力勝負"
+        "NT名古屋"
       ],
+      "status": 4,
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:1142",
-      "title": "観客が試合にコミット",
-      "sourceUrl": "https://protopedia.net/prototype/1142",
-      "summary": "なんで選手交代しないんだ、 なんでそこで交代するんだ、記録がかかってるのに。 ファンはいつもやきもきするものです。 試合は監督が動かすもの？ 観戦している観客が試合にコミットする。そんな観戦の新しい**顧客体験**を提供します。",
+      "id": "protopedia:1140",
+      "title": "BlindGolf",
+      "sourceUrl": "https://protopedia.net/prototype/1140",
+      "summary": "ナイスショット!",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/43957060-cc22-4a9d-90c3-f4a9c6e60db7.png",
+      "mainUrl": "https://protopedia.net/pic/1effacab-d5f9-46da-9f0b-04e4173e223f.jpg",
       "authors": [
-        "@junokabe"
+        "@eigokainai",
+        "@kazumayasuda",
+        "@kendoi",
+        "@takerusunahase"
       ],
       "tags": [
         "NRIハッカソン"
@@ -69,20 +74,22 @@
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:3351",
-      "title": "IRリモコン",
-      "sourceUrl": "https://protopedia.net/prototype/3351",
-      "summary": "エアコンの自動制御のテストとして、既製品のベッドランプのリモコンをM5StackのIRsensorで実装してみました。",
+      "id": "protopedia:2",
+      "title": "プロジェクターをIoTしてみた",
+      "sourceUrl": "https://protopedia.net/prototype/2",
+      "summary": "昨年(2016年)に開催中止になった for Pro ハッカソンでつくりたかったアイデア。1年寝かせたけど、世に出てこなかったようなので、今回、締め切り前の1泊2日でつくってみました。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/",
+      "mainUrl": "https://protopedia.net/pic/8d0c7a7e-0a87-416d-98a2-8bad511e6a89.png",
       "authors": [
-        "えりな@erina000"
+        "ひさやん@hisayan"
       ],
-      "status": 4,
+      "tags": [
+        "FPGA"
+      ],
       "licenseType": "CC BY 4+"
     }
   ],
   "offspringCandidates": [
-    "mashup-000011"
+    "mashup-000027"
   ]
 }
