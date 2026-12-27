@@ -3070,5 +3070,66 @@
       "手触り体験",
       "学習玩具"
     ]
+  },
+  {
+    "id": "mashup-000052",
+    "schemaVersion": 1,
+    "title": "VRワークアウト＆アルコールドリンク・ハプティックパーティデバイス",
+    "summary": "VRヘッドセットとハプティックバックパック、アルコール検知／自動注ぎデバイスを組み合わせ、運動やゲームを楽しむ中で、スマート飲料供給とソーシャル共有を実現する総合パーティ体験装置。",
+    "concept": "本装置は、参加者がVRヘッドセットを装着し、ハプティックバックパックで地形や走行感覚を体感しながら、外部に設置されたスマートポーター（自動注ぎ装置）が音声・LEDで指示し、アルコール濃度が一定値に達するとゲームが自動開始。飲酒レベルに応じてAIアバターが難易度を調整し、安全情報を音声で案内。サーバーとのBLE通信でリアルタイムにLINE Botへ走行距離・心拍数・飲料消費量を送信し、友人とリーダーボードを共有。低消費電力設計と3Dプリント軽量本体により、屋外で数時間連続使用可能。",
+    "mechanism": "デバイスはESP32マイクロコントローラを中心に構成。ビーコン・GPSで位置情報を取得し、ハプティックモジュールが振動パターンを制御。サーボモーターでスマートポーター内の飲料ピッキングを行い、ユーザーの手が触れない状態で自動注ぎ。アルコール濃度はマイクロアルコールセンサーで測定し、閾値を超えると内部FSMがゲーム開始へ遷移。音声認識ライブラリとLINE Messaging APIでユーザー操作を受け付け、AI音声アバター（GPUベース）で難易度調整と安全指示を実行。すべてのデータはBLEでスマートフォン／クラウドへ継続送信。",
+    "useCases": [
+      "VRランニングイベント：参加者は山岳風トラックを走り、ハプティック振動と音響誘導でリアル感を得る。自動注ぎで水分補給を忘れずに実施でき、運動の合間にゲームが挿入され社交性が高まる。",
+      "企業ワークショップ：従業員がVR社内ツアーを体験しながら、実際に飲料を注ぎ、LINEを通じて同僚とスコアを競い合う。",
+      "観光地アクティビティ：観光客がVRガイドを受けつつ、スマートポーターで現地の特産飲料を余裕なく飲み、友人とLINEで記録を共有。",
+      "ホームエンターテインメント：自宅でVRゲームをプレイし、デバイスが自動注ぎで飲み物を供給し、家族とLINEで相互にスコア共有。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000028",
+        "trait": "アルコール濃度検知によりゲーム開始条件を自動設定し、サーボモーターでスマートポーターが飲料を自動注ぎ。音声認識とLEDインジケーターで双方向インタラクションを実現し、BLEでスマホ連携。低消費電力設計で数時間連続動作が可能。"
+      },
+      {
+        "parentId": "mashup-000048",
+        "trait": "VRヘッドセットと音響誘導による没入型体験、ハプティックバックパックで振動フィードバック、GPS/BLEビーコンで位置追跡、AIアバターが酔いレベルと安全指示を音声で案内し、LINE Messaging APIを通じてリアルタイム共有。軽量設計と低消費電力で屋外での長時間使用が可能。"
+      }
+    ],
+    "parents": [
+      "mashup-000028",
+      "mashup-000048"
+    ],
+    "generation": 5,
+    "mode": "fusion",
+    "sourceIssue": 125,
+    "slot": "2026-12-27T11",
+    "createdAt": "2026-12-27T11:04:44.667Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A futuristic device set up in an outdoor park during twilight. In the foreground, a person wearing a sleek VR headset and a lightweight haptic backpack moves along a winding trail. The haptic straps vibrate subtly to simulate terrain changes. Beside the runner, a small, stylish smart pouring unit sits on a portable table, its sleek stainless steel body glinting. LED panels on the unit pulse in sync with the user's movements. A second device, a beacon-like GPS module, is attached to the backpack, emitting faint blue light. In the background, a line of friends follow the runner, each holding a diverse array of colorful drinks that pour themselves into mugs automatically. The scene is illuminated by soft, ambient lights, and a faint holographic display projects game scores and progress bars, while a subtle AI avatar appears as a translucent figure guiding the runner. The composition conveys a harmonious blend of technology, movement, and social interaction, showcasing the device's multi-faceted capabilities.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000052.png",
+    "requestHash": "588bb473f56d87968e3550b85b639173318047a1cb8a9eda2e97f873f11e0873",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "BLE",
+      "Servo",
+      "Haptic Feedback",
+      "VR Headset",
+      "GPS"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "アウトドア"
+    ],
+    "keywords": [
+      "VR",
+      "ハプティック",
+      "自動注ぎ",
+      "アルコール検知",
+      "ゲーム開始",
+      "LINE連携",
+      "音響誘導",
+      "AIアバター"
+    ]
   }
 ]
