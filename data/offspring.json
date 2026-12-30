@@ -3131,5 +3131,68 @@
       "音響誘導",
       "AIアバター"
     ]
+  },
+  {
+    "id": "mashup-000053",
+    "schemaVersion": 1,
+    "title": "スキーゴルフARハイブリッド体験システム",
+    "summary": "スキー場とゴルフ練習を一体化し、ARでビールとホログラムゴルフを同時に投影、座席管理と姿勢調整・酔い判定を組み合わせ安全かつ没入感の高いアウトドア体験を提供する。",
+    "concept": "スキー場のロッジや休憩エリアに設置されたホログラム投影装置と、ヘルメットに装着したAR投影ユニットを連携させることで、滑走中にビールの蒸気を映像化しつつ、フロアに仮想のゴルフリンクを投影。利用者はヘルメットのレンズを通じて、仮想ゴルフクラブのスイングを体感しながら、座席に座るたびに自動でビールが注がれる。さらに、腰部に装着されたジャイロセンサと体温・アルコールセンサがリアルタイムでデータをESP32に送信し、AI酔い判定と姿勢補正アルゴリズムが座席の空き情報と共にビール注ぎのタイミングやホログラムの難易度を自動調整。LINE Botとの連携により、友人と合流ポイントやスコアを共有でき、協力プレイが可能。これにより、滑走後のリラックスとスキルアップを同時に楽しめる安全なアウトドアエンタメが実現する。",
+    "mechanism": "1) ヘルメットARユニット：OpenGL ESベースのARライブラリとESP32のWi‑Fiで投影映像を制御。ビール蒸気・雪晶エフェクトはホログラムに合成。2) 座席管理：Arduino＋BLEモジュールで座席占有と温度を検知し、サーボで自動ビール注ぎ。3) 姿勢・酔い検知：ジャイロモータとAI酔い判定アルゴリズムで姿勢角度を取得し、体温・アルコールセンサと共にMQTTでクラウドへ送信。4) AI難易度調整：AIが姿勢と酔いレベルに応じてホログラムの反射率・スイング感度をリアルタイムで変更。5) ハプティックフィードバック：振動アクチュエータで姿勢誤差を知らせ、座席譲渡を促す。6) LINE Bot APIで合流案内・スコア共有、仮想ショップ取引を実装。",
+    "useCases": [
+      "1. スキー休憩場所でのARビール投影と座席情報の可視化、友人との合流ポイント案内。",
+      "2. スキー場の屋内練習エリアでの投影式ゴルフリンクに挑戦、姿勢補正と酔い判定で安全な練習。",
+      "3. 観光客向けにARビールのデモンストレーションとゴルフホログラム体験を組み合わせたイベント。",
+      "4. 企業イベントでチームビルディングを目的に、座席管理とホログラムゴルフを連動。",
+      "5. スキーシーズン終了後の夜間イベントで、スクリーンに投影されたゴルフリンクを楽しむワイン試飲。",
+      "6. LINE BotでスコアをSNSにシェアし、仮想ショップでリワードを獲得できるソーシャルプレイ。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000050",
+        "trait": "ヘルメットAR投影によるビール蒸気・雪晶エフェクト、座席占有検知＋自動ビール注ぎ、アルコールセンサーとTASPO決済による安全飲酒管理、振動アクチュエータで譲り合い促進、低消費電力設計とLINE Botによる合流案内。"
+      },
+      {
+        "parentId": "mashup-000039",
+        "trait": "ESP32とWi‑Fiで既製プロジェクターのIoT化、ジャイロモータで姿勢測定、AI酔い判定アルゴリズム、VRヘッドセットと投影同期、ハプティックフィードバックデバイス、TLS暗号化通信とMQTTで位置情報・姿勢データをリアルタイム送信、LINE Messaging APIでスコア共有と仮想ショップ取引。"
+      }
+    ],
+    "parents": [
+      "mashup-000050",
+      "mashup-000039"
+    ],
+    "generation": 7,
+    "mode": "fusion",
+    "sourceIssue": 131,
+    "slot": "2026-12-30T11",
+    "createdAt": "2026-12-30T11:46:31.581Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek ski resort setting at sunset, with a ski lift background and snow-capped mountains. In the foreground, a group of snowboarders wearing helmets that display a glowing holographic beer steam and a miniature holographic golf course projected onto the snow. The helmets have AR display panels showing a beer mug and a golf ball trajectory. The scene includes a dashboard of projected seats with a LED indicator showing occupied status, and a sleek device on a table showing an ESP32-based controller with Bluetooth signals. The atmosphere conveys technology, safety, and fun, with a clear visual distinction between AR beer projection, seat management system, and holographic golf scattering on the snowy ground. The image should be highly detailed, vibrant, and illustrative of an integrated experience. The prompt reflects the product’s core features : AR beer, seat occupancy, posture AI, haptic feedback, and virtual golf hologram, all in a single imaginative illustration. Ensure the image looks futuristic and inviting, suitable as a marketing thumbnail. Use soft lighting, cinematic composition, and a balanced color palette. The image should give a clear idea of the AR glasses, projection, and the interactive UI.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000053.png",
+    "requestHash": "744d1db748cf441ac0085815ab2d14e07b8be5547e7bb2c5f0c842dd2a6aaf9b",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32",
+      "BLE",
+      "Arduino",
+      "OpenGL ES",
+      "AR Library",
+      "MQTT"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "ARビール投影",
+      "座席管理",
+      "姿勢補正",
+      "酔い判定",
+      "ホログラムゴルフ",
+      "LINE連携",
+      "ハプティックフィードバック"
+    ]
   }
 ]
