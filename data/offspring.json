@@ -3258,5 +3258,70 @@
       "金色フレーク",
       "AR投影"
     ]
+  },
+  {
+    "id": "mashup-000055",
+    "schemaVersion": 1,
+    "title": "ドライブ・ミートアップ・メモセーフティシステム",
+    "summary": "山岳道路でドライバーが姿勢をモニタし疲労を検知しつつ、風景や観光スポットを瞬時に記録。姿勢・位置データとアイテムのゲーム化により、安全かつ楽しい休憩・交流を自動提案するアプリ＆モジュール型システム。",
+    "concept": "山岳道路を走行するドライバーは、急カーブや長時間運転で姿勢が崩れたり、過度の疲労を感じやすい。本システムは、車内に設置した小型ゴリオモジュール（Bluetoothで姿勢角速度を送信）とスマホ連携により、リアルタイムで姿勢を監視。AI酔い・疲労判定アルゴリズムが危険状態を検知すると、車両からBluetooth Beaconで位置情報を取得し、最適な休憩・ミートアップスポット（等級付の安全確保ポイント）を提案。ドライバーはワンタップ・音声で現在位置・写真・メモを記録し、マップ上にピンとして保存。さらにゲームサーバーにより、姿勢維持や安全運転が評価され、仮想ショップで地元酒類やスナックが購入できる。これにより、運転者は安全対策を楽しみながら、近隣のドライブ仲間と交流でき、地域文化を体験できる。",
+    "mechanism": "1. モジュール設置：車内本体に小型ジャイロ台を設置し、Bluetoothでスマホへ姿勢情報送信。2. AI判定：スマホは姿勢データと音声認識で疲労・酔い判定。3. Beacon位置取得：Bluetooth BeaconとGPSで正確な位置取得。4. ミートアップ算出：サーバーが位置・疲労状態に応じて安全休憩点を計算。5. 迅速記録：ワンタップ/音声で現点の写真・メモ・位置をクラウドに保存。6. ゲーム化：姿勢維持時間が長いほどスコアアップし、仮想ショップで地域商品と交換。7. 通信暗号化：TLSでデータ通信を安全化。",
+    "useCases": [
+      "山岳ドライブ①：長距離走行中に疲労検知で休憩ポイントを自動提案し、バリアフリーな休憩エリアへ誘導。",
+      "山岳ドライブ②：ワンタップで絶景スポットを記録し、後日マップ上で友人と共有。",
+      "山岳ドローンオペレーション：ドローン操縦者が姿勢を維持しながら撮影場所を記録。",
+      "観光バス運행：運転手の姿勢・疲労管理と観光スポット記録を統合。",
+      "モーティベーションイベント：地域の安全ドライブイベントでポイント制のゲームを開催。",
+      "危険予測支援：道路工事や事故多発地点を事前に回避。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000008",
+        "trait": "本発明はGyroBeacon Meetupシステムから、モジュール式ジャイロ台による高精度姿勢制御、Bluetoothでの姿勢データ送信、LINE Beaconを用いた正確な位置取得、AIによる酔い判定、BOTによる集合ポイント算出、ゲームサーバーとの連携、仮想アイテム報酬とTLS暗号化通信を継承している。"
+      },
+      {
+        "parentId": "protopedia:93",
+        "trait": "ドライブメモ for くるくるピからは、GPS・スマートフォンカメラ・マップAPI、音声認識を用いたワンタップ・簡易記録、走行中安全に操作できるUI、位置情報と写真の自動連携、後日マップ上にピンとして表示する機能を継承している。"
+      }
+    ],
+    "parents": [
+      "mashup-000008",
+      "protopedia:93"
+    ],
+    "generation": 3,
+    "mode": "fusion",
+    "sourceIssue": 135,
+    "slot": "2027-01-01T12",
+    "createdAt": "2027-01-01T12:39:27.205Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek, small dashboard-mounted device resembling a compact sensor module with a subtle LED indicator and a detachable clip for smartphone integration. The device features a lightweight gyro housing with a small decorative dome that suggests motion sensing. The accompanying smartphone shows an open map with markers indicating real-time location, an overlay of suggested rest points, and a user-friendly interface for tapping a ‘Record’ button. In the background, a winding mountain road stretches under a clear sky, dotted with scenic spots and a small icon on the map that glows green to signify a safe meeting spot. The scene conveys safety, connectivity, and the joy of capturing memories while driving through rugged terrain. The image highlights the fusion of technology and outdoor adventure, showcasing a device that keeps drivers safe and engaged with their surroundings. The overall aesthetic is modern, functional, and invites drivers to explore responsibly while sharing their experiences.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000055.png",
+    "requestHash": "481628b898572067fa6bb171781cfd8c32449f68079104424f3af00cf4a4e9d1",
+    "requesterAuto": true,
+    "technologies": [
+      "GPS",
+      "Bluetooth",
+      "Beacon",
+      "スマートフォンカメラ",
+      "音声認識",
+      "AI (疲労判定)"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活",
+      "医療・ヘルスケア"
+    ],
+    "keywords": [
+      "ドライブメモ",
+      "姿勢検知",
+      "疲労検知",
+      "ミートアップ",
+      "安全提案",
+      "仮想ショップ",
+      "Bluetooth",
+      "TLS"
+    ]
   }
 ]
