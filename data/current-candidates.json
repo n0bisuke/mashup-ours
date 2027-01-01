@@ -1,46 +1,74 @@
 {
   "schemaVersion": 1,
-  "slot": "2027-01-01T1745",
-  "generatedAt": "2027-01-01T17:47:11.723Z",
-  "nextSlot": "2027-01-01T1800",
+  "slot": "2027-01-01T2245",
+  "generatedAt": "2027-01-01T22:56:29.679Z",
+  "nextSlot": "2027-01-01T2300",
   "source": "data/sample-prototypes.json",
   "candidates": [
     {
-      "id": "protopedia:1131",
-      "title": "COLOR BLASTER",
-      "sourceUrl": "https://protopedia.net/prototype/1131",
-      "summary": "作品概要 *** ** * ** *** **さあ、あなたの景色をゲームフィールドに。** COLOR BLASTERは身の回りにあるモノの「色」がマトになる新感覚シューティングゲームです。遊び方はシンプル。指定された色を持つモノを探し、狙いを定めてトリガーを引く、たったそれだけ。 場所を問わず、子供も大人も楽しむことができます。",
+      "id": "protopedia:1147",
+      "title": "EEEEEカバディ",
+      "sourceUrl": "https://protopedia.net/prototype/1147",
+      "summary": "楽しいプロダクトを楽しく開発しました！",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/4ab65b91-f7cd-458b-82c3-9a70a2192b0e.jpg",
+      "mainUrl": "https://protopedia.net/pic/a7dc4dad-ef01-48c7-b7ce-202b2a3b9c53.jpg",
       "authors": [
-        "@HironoriSakata"
+        "@kojikumanami",
+        "Hiroyoshi Takahashi@hirotakahashi",
+        "岡田雄太@yutaokada",
+        "萩村卓也@takuyahagimura"
       ],
       "tags": [
-        "arduino",
-        "Python",
-        "Raspberry Pi"
+        "NRIハッカソン"
       ],
       "status": 2,
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:5",
-      "title": "KENPARIS（ケンパリス）",
-      "sourceUrl": "https://protopedia.net/prototype/5",
-      "summary": "ケンケンパって昔やりましたよね？テトリスって昔やりましたよね？",
+      "id": "protopedia:1138",
+      "title": "Prace - キミの走りで制圧セヨ(ランニング × 道場破り)",
+      "sourceUrl": "https://protopedia.net/prototype/1138",
+      "summary": "ランニングの新しい世界観を作り上げます!ぜひタッチ&トライなどで御覧ください!",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/a7a7ae1f-5507-4c89-81c7-023aa920642e.png",
+      "mainUrl": "https://protopedia.net/pic/63e708bb-d380-4fe7-9b35-37a23c185d4e.png",
       "authors": [
-        "ひさやん@hisayan",
-        "ピーターパーカー@peterparker",
-        "佐田幸宏@yukihirosada",
-        "山森美穂@yamamo"
+        "@izumiwatanabe",
+        "@jonghyochang",
+        "@wataruyamaguchi"
       ],
       "tags": [
-        "micro:bit",
-        "ケンケンパ",
-        "体力勝負"
+        "NRIハッカソン"
       ],
+      "status": 2,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:93",
+      "title": "ドライブメモ for くるくるピ",
+      "sourceUrl": "https://protopedia.net/prototype/93",
+      "summary": "ドライブ中の気になる場所を見つけた時にくるくるピっと記録する 。",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/bf6338ec-5205-413a-bbaf-2239b34fae07.png",
+      "authors": [
+        "ひで@blue_islands"
+      ],
+      "status": 4,
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:1123",
+      "title": "寝かしつけ時に帰宅回避Bot",
+      "sourceUrl": "https://protopedia.net/prototype/1123",
+      "summary": "小さい子供を寝かしつけしているときにうっかり帰宅してしまい子供が覚醒、寝かしつけやり直しになることほど悲しいことはありません。 寝かしつけ時帰宅回避Botは家で寝かしつけがおこなわれているのか、もう寝かしつけが終わったのかを教えてくれるBotです。",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/75e25d37-8765-44fc-8836-4bd4cee86558.jpg",
+      "authors": [
+        "ajimitei@ajimitei"
+      ],
+      "tags": [
+        "M5Stack"
+      ],
+      "status": 2,
       "licenseType": "CC BY 4+"
     },
     {
@@ -60,38 +88,9 @@
         "飲み会が盛り上がる"
       ],
       "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:93",
-      "title": "ドライブメモ for くるくるピ",
-      "sourceUrl": "https://protopedia.net/prototype/93",
-      "summary": "ドライブ中の気になる場所を見つけた時にくるくるピっと記録する 。",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/bf6338ec-5205-413a-bbaf-2239b34fae07.png",
-      "authors": [
-        "ひで@blue_islands"
-      ],
-      "status": 4,
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:2500",
-      "title": "M5StickVで金のウンコを動かしてガキを驚かす",
-      "sourceUrl": "https://protopedia.net/prototype/2500",
-      "summary": "Let's make a demo that will surprise the kid who was sucked by the poop!",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/55a484aa-716f-45a7-9b7d-878a4409f35f.jpg",
-      "authors": [
-        "kinneko@kinneko"
-      ],
-      "tags": [
-        "NT名古屋"
-      ],
-      "status": 4,
-      "licenseType": "CC BY 4+"
     }
   ],
   "offspringCandidates": [
-    "mashup-000055"
+    "mashup-000030"
   ]
 }
