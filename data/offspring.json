@@ -3323,5 +3323,69 @@
       "Bluetooth",
       "TLS"
     ]
+  },
+  {
+    "id": "mashup-000056",
+    "schemaVersion": 1,
+    "title": "AR‑VR ゴルフビアフェスティバルシステム",
+    "summary": "音声誘導VRゴルフと顔認証・決済で自動ビール注ぎ、アルコールセンサーでARアートとLED演出を連動させるアウトドア向け低消費電力オールインワンエンタメプラットフォーム。",
+    "concept": "夏季・キャンプ場やリゾート施設のアウトドアの丘で、参加者はVRヘッドセットを装着し、音声指示でゴルフのスイングを学びます。装置はESP32 MCUと顔認証センサーで年齢確認＋TASPO決済を行い、サーボモーターで個別にサンドバッグを開けビールを注ぎます。アルコールセンサーが測定したBACに応じてOpenGL ESベースのARアートがヘッドセットに投影され、LED配列がリズムに合わせて光ります。AI酔い判定モデルがリアルタイムで酔いスコアを算出し、ゲーム難度やドリンク量を自動調整。BLEビーコンとLINE Bot APIにより、遠隔の友人と位置情報を共有し、再会スポットを提案。低消費電力設計でバッテリー1日以上持続でき、ゴルフシミュレーションとビールフェスを同時に体験できる画期的なアウトドアエンタメを提供します。",
+    "mechanism": "システムは複合センサーとアクチュエータを統合。 VRヘッドセットは音声誘導とハプティック振動でスイングをサポート。 ESP32 MCUは顔認証で年齢確認を行い、TASPO決済端末と通信。決済完了後、サーボモーターが自動注ぎユニットを駆動し、ビールをご希望の量だけ注ぎます。アルコールセンサーがBACを測定し、点数がAI酔い判定モデルへ入力。モデルは酔いリスクを評価し、ゲームレベルやドリンク制御をリアルタイムで変更します。ARアートはOpenGL ESでレンダリングされ、アルコールレベルに連動した色彩と映像をヘッドセットに投影。LED配列はBluetoothで同期し、音楽やゲームイベントに合わせて光ります。BLEビーコンとLINE Botは位置情報共有とメッセージ通知を担当。全ての通信はTLSで暗号化され、低電力設計（ESP32 Low‑Powerモード・太陽光充電）により長時間運用可能。",
+    "useCases": [
+      "1. リゾートの屋外ゴルフコースで、来場者が音声誘導VRでスイングを学びつつ自動でドリンクを楽しむ。",
+      "2. 友人同士が遠隔で位置情報を共有し、再会スポットへ誘導されながらビールフェスを開催。",
+      "3. 視覚障害者が音声誘導でゴルフを体験し、安全にドリンクを摂取できる。",
+      "4. 夏季フェスでアルコール制御とARアートでユニークな演出を提供し、参加者の酔いを管理。",
+      "5. カルチャーパークでイベント主催者が簡易設置して、参加者に飲酒とゲームの両方を楽しんでもらう。",
+      "6. テーマパークの大人向けエリアで、VRゴルフとビール自動注ぎを組み合わせたメニューを提供。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000037",
+        "trait": "音響誘導VRゴルフ、サーボモーターによる自動飲料注ぎ、AI酔い判定・難易度調整、3軸ジャイロ・加速度計で姿勢監視、LINE Beacon同期、低電力・軽量設計と音声誘導。"
+      },
+      {
+        "parentId": "mashup-000041",
+        "trait": "顔認証で年齢確認＋TASPO決済、アルコールセンサーでトリガーされるARアート、LED・サーボ演出、LINE Botによる位置共有・再会スポット提案、BLE Beacon位置情報共有、OpenGL ESベースARライブラリ、低消費電力ESP32と統合。"
+      }
+    ],
+    "parents": [
+      "mashup-000037",
+      "mashup-000041"
+    ],
+    "generation": 6,
+    "mode": "fusion",
+    "sourceIssue": 136,
+    "slot": "2027-01-02T01",
+    "createdAt": "2027-01-02T01:11:20.661Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A sleek outdoor setup showing a group of people wearing lightweight VR headsets standing on a green golf tee. Behind them is a portable, solar‑powered cup dispenser unit with a servo motor and LED panel. The top of the dispenser displays a 3D holographic beer mug that animates with a ripple effect as it pours. In the background, a curved AR screen projects colorful golf pins and a dynamic beer‑shaped AR art that moves to music. A small, wrist‑mounted BLE beacon glows blue, and a handheld TASPO card reader sits beside a rustic wooden counter. The scene is bathed in warm sunset light, highlighting the friendly, safe atmosphere of a combined golf and beer festival. The entire composition showcases the harmony of VR audio guidance, facial recognition, automatic beverage dispensing, AI intoxication monitoring, and AR/LED visual spectacle in one seamless experience.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000056.png",
+    "requestHash": "c091472be9045af96f62df863873eb7678c5e7599e55230e3d7dabf9ae60d613",
+    "requesterAuto": true,
+    "technologies": [
+      "VRヘッドセット",
+      "ESP32 MCU",
+      "HVC‑C顔認証センサー",
+      "TASPO決済端末",
+      "アルコールセンサー",
+      "Servo Motor"
+    ],
+    "domains": [
+      "アウトドア",
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "AR",
+      "VR",
+      "飲料自動注ぎ",
+      "顔認証",
+      "フェイス認証",
+      "AI酔い判定",
+      "LED演出",
+      "音声誘導"
+    ]
   }
 ]
