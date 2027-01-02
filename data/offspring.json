@@ -3387,5 +3387,68 @@
       "LED演出",
       "音声誘導"
     ]
+  },
+  {
+    "id": "mashup-000057",
+    "schemaVersion": 1,
+    "title": "アルコール・アクティビティ・ハイブリッドVRゴルフ＆ARアートシステム",
+    "summary": "リアルタイムBAC・姿勢検知で動的に難易度を調整しつつ、スピン・スイングデータでVRゴルフを演出。加えて、3DアートをAR投影し、ハプティック・LED・サーボで感覚を拡張、LINEでスコアやクーポンを共有できる総合エンタメデバイスです。",
+    "concept": "本システムは、山岳地帯や屋外イベントでの飲酒状態の安全かつ楽しいVRゴルフ体験を実現します。対象者は専用ハンドヘルド（ESP32-M5StickV型）を帽子や手首に装着し、クラブに取り付けたセンサーと連携。デバイスは呼気BACと姿勢角度をリアルタイムで取得し、AI酔い判定アルゴリズムで難易度係数を即座に更新。さらに、スピン角・スイング速度をクラブ内センサユニットから取得し、VRヘッドセットへ送信。VR環境では、音声認識でコマンドを受け付け、ハプティック振動でショットフェードバック、LEDディスプレイでスコアを表示し、AR投影で自動生成された3Dグラフィックを周囲に投影。LINE Messaging APIとTLS暗号化通信で安全にスコアやクーポンを共有し、仮想ショップでカスタムアイテムを購入可能。視覚障がい者向け音響モードも搭載し、誰もが参加できる。使用場面は、雪山の飲み会、音楽フェス、屋外イベント、夜のリラックスタイムなど、多彩に応用できる。",
+    "mechanism": "デバイスは3つの主要モジュールで構成されます。1) センサモジュール：ESP32-M5StickVに搭載されたジャイロ・加速度計と低消費電力アルコールセンサが、姿勢角度と呼気BACを100Hzで取得。2) 通信モジュール：BLEでVRコントローラへ姿勢・BACデータを送信し、Wi‑FiとTLSでNode‑REDサーバへアップロード。3) 出力モジュール：VRヘッドセットにOpenGL ESベースARエンジンで3Dアートを投影し、ハプティック振動モータでショット感覚を提供。LEDリングとサーボモータでスコアと報酬を表示・返却。AI酔い判定アルゴリズムはNode‑REDフロー内で実行され、ゲーム難易度係数をリアルタイムに計算。LINE Beaconを用いて参加者の位置を取得し、TLS暗号化通信でLINE Botへスコア・クイズデータを送信。全体の制御はESP32上の有限状態機械＋簡易ニューラルネットワークで実装。",
+    "useCases": [
+      "雪山の飲み会で、酔いに合わせて自動調整されるVRゴルフを周囲と共有し、ハプティックで安全感を高める。",
+      "屋外フェスで、ブース内にAR投影を設置し、参加者が自動生成アートを鑑賞しつつスコアをLINEで送信。",
+      "夜間のキャンプで、LEDリングを用いた照明とサーボでコスチューム化し、ゲームエンクルーを演出。",
+      "視覚障がい者向けに音響モードを有効化し、音声誘導でショット判定を行う。",
+      "モバイルデバイスのアプリと連携し、飲酒状態を記録し、翌日の健康管理に活用。",
+      "イベント会場で、仮想ショップと連動し、ゴルフ成功時にLINEクーポンが付与される。"
+    ],
+    "inheritedTraits": [
+      {
+        "parentId": "mashup-000032",
+        "trait": "親Aからは、酔い検知に基づくダイナミック難易度調整、スピン・スイングセンサ統合、VR音響誘導＋ハプティックフィードバック、音声認識操作、LINE Botによるスコア共有・クイズ生成、視覚障がい者モードを取得。"
+      },
+      {
+        "parentId": "mashup-000035",
+        "trait": "親Bからは、姿勢角度とBACのリアルタイム検知、AI酔い判定アルゴリズム、Node-REDでのデータ統合、OpenGL ES ARエンジンによる3Dアート生成、ハプティック・LEDリング・サーボモータによる物理的フィードバック、LINE Beacon＋TLS暗号化通信を取得。"
+      }
+    ],
+    "parents": [
+      "mashup-000032",
+      "mashup-000035"
+    ],
+    "generation": 6,
+    "mode": "fusion",
+    "sourceIssue": 137,
+    "slot": "2027-01-02T17",
+    "createdAt": "2027-01-02T17:28:57.157Z",
+    "model": "@cf/openai/gpt-oss-20b",
+    "status": "idea",
+    "imagePrompt": "A compact wrist-mounted device on a golf club head: a sleek black ESP32-M5StickV unit with a small LED ring glowing blue, a haptic motor indicator, and a subtle sensor array. The device is connected via thin cables to a lightweight VR headset. The scene shows an outdoor setting with a snow-covered hill, a visible LED display on the device showing score, and a 3D art projection orbiting around the user in the background. The image emphasizes the integration of alcohol detection, haptic feedback, AR art, and real-time score sharing via a transparent UI on the headset.. Style: retro 16-bit pixel art illustration, flat shading, warm cozy laboratory aesthetic, harmonious with a small 8bit research lab scene. Square 1:1 composition, centered subject, clear silhouette. Show the device appearance, how it works, and a scene of it being used. Original design only: do not imitate characters or art from any existing game or franchise. Not a photograph: no photorealism. IMPORTANT: no text of any kind — no letters, no numbers, no Japanese characters, no logos, no captions, no speech bubbles.",
+    "imagePath": "assets/inventions/mashup-000057.png",
+    "requestHash": "b40f05a0f5baca027f823b97f7c67eca37e297e70967116556fd247b0d880c85",
+    "requesterAuto": true,
+    "technologies": [
+      "ESP32-M5StickV",
+      "BLE",
+      "Wi‑Fi",
+      "Node‑RED",
+      "OpenGL ES",
+      "VR audio"
+    ],
+    "domains": [
+      "エンターテインメント",
+      "日常生活"
+    ],
+    "keywords": [
+      "アルコール検知",
+      "ダイナミック難易度",
+      "ARアート",
+      "ハプティックフィードバック",
+      "LEDリング",
+      "LINE連携",
+      "姿勢監視",
+      "VRゴルフ"
+    ]
   }
 ]
