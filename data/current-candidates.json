@@ -1,35 +1,50 @@
 {
   "schemaVersion": 1,
-  "slot": "2027-01-02T1045",
-  "generatedAt": "2027-01-02T10:45:41.870Z",
-  "nextSlot": "2027-01-02T1100",
+  "slot": "2027-01-02T1700",
+  "generatedAt": "2027-01-02T17:09:34.542Z",
+  "nextSlot": "2027-01-02T1715",
   "source": "data/sample-prototypes.json",
   "candidates": [
     {
-      "id": "protopedia:101",
-      "title": "鯖江夕景",
-      "sourceUrl": "https://protopedia.net/prototype/101",
-      "summary": "鯖江夕景は鯖江市のオープンデータの鯖江百景を基に制作しています。夕景はその日ごとに違う顔を見せてくれて、季節ごとにも変化をもたらします。鯖江市の観光地の魅力を引き出すため、鯖江夕景を活用してください。",
+      "id": "protopedia:22",
+      "title": "コスラッピー",
+      "sourceUrl": "https://protopedia.net/prototype/22",
+      "summary": "クラッピーのコスプレ用です参考URL:",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/4c30e575-7c24-42be-b318-3b00c001f7b1.png",
+      "mainUrl": "https://protopedia.net/pic/6c255377-2995-4a7f-9ee5-77b75faeb943.jpg",
       "authors": [
-        "ひで@blue_islands"
+        "Masawo Yamazaki@masawoyamazaki"
+      ],
+      "tags": [
+        "クラッピーチャレンジ"
+      ],
+      "licenseType": "CC BY 4+"
+    },
+    {
+      "id": "protopedia:2500",
+      "title": "M5StickVで金のウンコを動かしてガキを驚かす",
+      "sourceUrl": "https://protopedia.net/prototype/2500",
+      "summary": "Let's make a demo that will surprise the kid who was sucked by the poop!",
+      "generation": 0,
+      "mainUrl": "https://protopedia.net/pic/55a484aa-716f-45a7-9b7d-878a4409f35f.jpg",
+      "authors": [
+        "kinneko@kinneko"
+      ],
+      "tags": [
+        "NT名古屋"
       ],
       "status": 4,
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:1147",
-      "title": "EEEEEカバディ",
-      "sourceUrl": "https://protopedia.net/prototype/1147",
-      "summary": "楽しいプロダクトを楽しく開発しました！",
+      "id": "protopedia:1142",
+      "title": "観客が試合にコミット",
+      "sourceUrl": "https://protopedia.net/prototype/1142",
+      "summary": "なんで選手交代しないんだ、 なんでそこで交代するんだ、記録がかかってるのに。 ファンはいつもやきもきするものです。 試合は監督が動かすもの？ 観戦している観客が試合にコミットする。そんな観戦の新しい**顧客体験**を提供します。",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/a7dc4dad-ef01-48c7-b7ce-202b2a3b9c53.jpg",
+      "mainUrl": "https://protopedia.net/pic/43957060-cc22-4a9d-90c3-f4a9c6e60db7.png",
       "authors": [
-        "@kojikumanami",
-        "Hiroyoshi Takahashi@hirotakahashi",
-        "岡田雄太@yutaokada",
-        "萩村卓也@takuyahagimura"
+        "@junokabe"
       ],
       "tags": [
         "NRIハッカソン"
@@ -38,35 +53,20 @@
       "licenseType": "CC BY 4+"
     },
     {
-      "id": "protopedia:2042",
-      "title": "ケッセ鬼を滅するMRチャンバラ運動アプリ",
-      "sourceUrl": "https://protopedia.net/prototype/2042",
-      "summary": "刀を振り回すチャンバラゲームによって有酸素運動を日々行い、減量を支援します。",
+      "id": "protopedia:9",
+      "title": "ゆずったー 〜新たなつり革を創造する〜",
+      "sourceUrl": "https://protopedia.net/prototype/9",
+      "summary": "おばあちゃんに優しい乗り物とは何か、 そんなコンセプトで、作品を作りました。 ＊ おばあちゃんがつり革に掴まる → 座っている誰か一人の座席がブルブルッ！！ → 思わず立ち上がります → 「譲り」 → 「日本も捨てたもんじゃないねぇ、ありがとう」と「譲られる」 そんな、おもてなしを実現します。 ※ 構想の過程で、つり革のコミュニケーション能力の高さに気づき、 パーソナルメディアとしてのつり革の可能性に目覚めました。 （「あと何駅で降りるかを震えで伝える」「今日ヒマなら飲み行かない？と、呼びかける」とか。） でもそれは、未来の話。 ここでは、その第一歩、今回作ったものについて。 《登場人物》 1. おばあちゃん 2. つり革＋温湿度センサ＋BLEモジュール powered by Konashi + Uzuki (MACNICA) 3. iPhone 4. Mac Book Air 5. IDCFサーバ 6. MyThings by Yahoo! 7. LittleBit （Arduinoボード含む） 8. テクタイルデバイス（音→震え） 9. 善意の第三者（ゆずってくれる人たち） 《流れ詳細》 a. おばあちゃんがつり革に掴まると、温度が計測されます → このデータは無線でiPhoneに飛びます b. 温度が一定以上になると、IDCFサーバにMyThingsのトリガーとして記録されま…",
       "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/1e83aa14-13a5-4df4-a9e7-a559122dd98e.png",
+      "mainUrl": "https://protopedia.net/pic/cab3aa3d-de0a-45a1-a872-8722f59ad8dd.jpg",
       "authors": [
-        "HideG@hideg"
+        "ひさやん@hisayan"
       ],
       "tags": [
-        "MagicLeap",
-        "MR",
-        "ゲーミフィケーション",
-        "呼吸"
-      ],
-      "status": 4,
-      "licenseType": "CC BY 4+"
-    },
-    {
-      "id": "protopedia:12",
-      "title": "DrunkenMaster byDrunker5",
-      "sourceUrl": "https://protopedia.net/prototype/12",
-      "summary": "お酒の場を楽しくするゲームです。酔っ払ってないとゲームはできません。",
-      "generation": 0,
-      "mainUrl": "https://protopedia.net/pic/88dc4f01-de60-4ad9-969c-a6f31f48451d.png",
-      "authors": [
-        "@yuukankin",
-        "ひさやん@hisayan",
-        "佐田幸宏@yukihirosada"
+        "arduino",
+        "Bluetooth",
+        "ショッカソン2015",
+        "社会課題を解決するデザイン"
       ],
       "licenseType": "CC BY 4+"
     },
@@ -88,6 +88,6 @@
     }
   ],
   "offspringCandidates": [
-    "mashup-000045"
+    "mashup-000010"
   ]
 }
