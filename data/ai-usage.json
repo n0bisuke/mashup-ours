@@ -44,11 +44,11 @@
       "estimatedNeurons": 281
     },
     "2027-01-02": {
-      "textCalls": 3,
+      "textCalls": 6,
       "imageCalls": 1,
-      "inputTokens": 6927,
-      "outputTokens": 7322,
-      "estimatedNeurons": 368
+      "inputTokens": 14847,
+      "outputTokens": 14822,
+      "estimatedNeurons": 716
     }
   }
 }
